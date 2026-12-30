@@ -1,324 +1,191 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<meta name="theme-color" content="#0a0a12">
-<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<meta http-equiv="Pragma" content="no-cache">
-<meta http-equiv="Expires" content="0">
-<title>VeilleSage — La veille GitHub qui monte</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0b12">
+<meta name="description" content="VeilleSage — toutes les veilles de Rachid : IA, GitHub, outils, mobile, sécurité, et les audios du matin.">
+<title>VeilleSage — Toutes tes veilles</title>
+<link rel="manifest" href="manifest.webmanifest">
 <style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{
-  --bg:#0a0a12;
-  --surface:#12121e;
-  --card:#1a1a2e;
-  --card-hover:#22223a;
-  --border:#2a2a44;
-  --accent:#00d4aa;
-  --accent-dim:#00a88a;
-  --gold:#f0b429;
-  --orange:#ff8a47;
-  --rose:#ff4d7a;
-  --violet:#a855f7;
-  --blue:#3b82f6;
-  --text:#e8e8f0;
-  --muted:#6b6b8a;
-  --radius:14px;
-  --radius-sm:10px;
-  --safe-bottom:env(safe-area-inset-bottom,0px);
-}
-html{scroll-behavior:smooth}
-body{
-  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Inter,sans-serif;
-  background:var(--bg);color:var(--text);
-  -webkit-font-smoothing:antialiased;
-  padding-bottom:calc(80px + var(--safe-bottom));
-  min-height:100vh;
-}
-
-/* HEADER STICKY */
-header{
-  background:var(--surface);
-  border-bottom:1px solid var(--border);
-  padding:14px 16px 10px;
-  position:sticky;top:0;z-index:100;
-  backdrop-filter:blur(24px);
-  -webkit-backdrop-filter:blur(24px);
-}
-.header-row{display:flex;align-items:center;gap:10px}
-.header-row h1{
-  font-size:20px;font-weight:800;letter-spacing:-0.3px;
-  background:linear-gradient(135deg,var(--accent),var(--gold));
-  -webkit-background-clip:text;
-  -webkit-text-fill-color:transparent;
-  background-clip:text;
-}
-.header-row .spacer{flex:1}
-.header-row .subtitle{font-size:11px;color:var(--muted);font-weight:500;letter-spacing:0.3px;text-transform:uppercase}
-.header-row .badge{background:var(--rose);color:#fff;font-size:10px;font-weight:700;padding:2px 8px;border-radius:20px;margin-left:4px;vertical-align:middle}
-.filter-bar{display:flex;gap:6px;margin-top:10px;overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:2px}
-.filter-bar::-webkit-scrollbar{display:none}
-.filter-btn{
-  padding:6px 14px;border-radius:20px;border:1px solid var(--border);
-  background:transparent;color:var(--muted);font-size:12px;font-weight:600;
-  cursor:pointer;transition:all .2s;flex-shrink:0;
-}
-.filter-btn.active{background:var(--accent);border-color:var(--accent);color:#000}
-.filter-btn:hover:not(.active){border-color:var(--accent);color:var(--text)}
-
-/* MAIN */
-main{max-width:640px;margin:0 auto;padding:16px}
-.section-label{
-  font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;
-  color:var(--muted);margin:20px 0 10px;padding:0 4px;
-}
-
-/* CARD */
-.card{
-  background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
-  margin-bottom:12px;overflow:hidden;transition:all .2s;
-}
-.card:hover{border-color:var(--accent-dim)}
-.card-header{
-  display:flex;align-items:flex-start;justify-content:space-between;
-  padding:14px 14px 12px;cursor:pointer;gap:10px;
-  -webkit-tap-highlight-color:transparent;
-}
-.card-header:active{background:var(--card-hover)}
-.card-left{flex:1;min-width:0}
-.card-category{
-  display:inline-block;font-size:10px;font-weight:700;text-transform:uppercase;
-  letter-spacing:0.4px;padding:2px 8px;border-radius:6px;margin-bottom:6px;
-}
-.cat-ia{background:rgba(59,130,246,.15);color:var(--blue)}
-.cat-agents{background:rgba(168,85,247,.15);color:var(--violet)}
-.cat-outils{background:rgba(0,212,170,.15);color:var(--accent)}
-.cat-devops{background:rgba(240,180,41,.15);color:var(--gold)}
-.cat-open-source{background:rgba(255,77,122,.15);color:var(--rose)}
-.cat-ml{background:rgba(255,138,71,.15);color:var(--orange)}
-.cat-design\/ui{background:rgba(244,114,182,.15);color:#f472b6}
-.cat-web{background:rgba(59,130,246,.15);color:var(--blue)}
-.cat-sécurité{background:rgba(251,191,36,.15);color:#fbbf24}
-.cat-data{background:rgba(52,211,153,.15);color:#34d399}
-.cat-image\/vision{background:rgba(196,181,253,.15);color:#c4b5fd}
-.cat-mobile{background:rgba(251,146,60,.15);color:#fb923c}
-.cat-defaut{background:rgba(107,107,138,.2);color:var(--muted)}
-.card-title{
-  font-size:15px;font-weight:700;line-height:1.35;margin-bottom:4px;
-}
-.card-title a{color:var(--text);text-decoration:none}
-.card-title a:hover{color:var(--accent)}
-.card-desc{
-  font-size:12.5px;color:#b0b0c8;line-height:1.45;margin:2px 0 5px;
-  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
-}
-.card-meta{font-size:11px;color:var(--muted);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-.card-meta .stars{color:var(--gold)}
-.card-meta .lang{color:var(--accent)}
-.card-arrow{font-size:14px;color:var(--muted);transition:transform .3s;flex-shrink:0;margin-top:2px}
-.card.open .card-arrow{transform:rotate(180deg)}
-
-.card-body{
-  max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s;
-  padding:0 14px;background:var(--surface);border-top:0 solid var(--border);
-}
-.card.open .card-body{
-  max-height:600px;padding:12px 14px;border-top-width:1px;
-  border-top-style:solid;
-}
-.card-body p{font-size:13px;line-height:1.6;color:#c8c8d8;margin-bottom:6px}
-.card-body .card-stats{font-size:11px;color:var(--muted);display:flex;gap:14px;margin-top:6px;flex-wrap:wrap}
-.card-body .visit-link{
-  display:inline-flex;align-items:center;gap:4px;margin-top:8px;
-  padding:6px 14px;border-radius:8px;background:var(--accent);color:#000;
-  font-size:12px;font-weight:700;text-decoration:none;transition:opacity .2s;
-}
-.card-body .visit-link:hover{opacity:.85}
-.card-body .date-badge{font-size:10px;color:var(--muted)}
-
-/* DATE GROUP */
-.date-group{margin-bottom:4px}
-.date-heading{
-  font-size:12px;font-weight:700;color:var(--muted);
-  padding:8px 4px 4px;display:flex;align-items:center;gap:8px;
-}
-.date-heading::after{content:'';flex:1;height:1px;background:var(--border)}
-
-/* EMPTY STATE */
-.empty-state{text-align:center;padding:40px 20px;color:var(--muted)}
-.empty-state .icon{font-size:48px;margin-bottom:12px}
-.empty-state p{font-size:14px}
-
-/* FOOTER */
-footer{
-  position:fixed;bottom:0;left:0;right:0;
-  background:var(--surface);border-top:1px solid var(--border);
-  padding:10px 16px calc(10px + var(--safe-bottom));
-  text-align:center;font-size:10px;color:var(--muted);
-  backdrop-filter:blur(20px);
-  -webkit-backdrop-filter:blur(20px);
-}
-footer .footer-label{font-weight:600;background:var(--accent);color:#000;padding:1px 8px;border-radius:4px;font-size:9px}
-
-/* LOADING */
-.loading{text-align:center;padding:40px;color:var(--muted)}
-.loading .spinner{width:24px;height:24px;border:3px solid var(--border);border-top-color:var(--accent);border-radius:50%;animation:spin .8s linear infinite;margin:0 auto 10px}
-@keyframes spin{to{transform:rotate(360deg)}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#0b0b12;color:#f2f2f7;padding-bottom:calc(158px + env(safe-area-inset-bottom));overflow-x:hidden}
+header{position:sticky;top:0;z-index:5;background:rgba(11,11,18,.95);backdrop-filter:blur(14px);padding:calc(12px + env(safe-area-inset-top)) 16px 10px;border-bottom:1px solid #26263a}
+h1{margin:0;font-size:26px;letter-spacing:-.3px;background:linear-gradient(135deg,#00d4aa,#f0b429);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:#a7a7bd;font-size:14px;margin-top:3px}
+.search{width:100%;margin-top:12px;padding:14px 16px;border-radius:14px;border:1px solid #33334d;background:#171725;color:#fff;font-size:16px;min-height:52px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 16px 4px;scrollbar-width:none;max-width:760px;margin:auto}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:0 0 auto;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #33334d;background:#171725;color:#ddd;font-weight:700;font-size:14px;cursor:pointer}
+.chips button.on{background:#00d4aa;color:#04120e;border-color:#00d4aa}
+main{padding:14px 16px;max-width:760px;margin:auto}
+.hero{background:linear-gradient(135deg,#123c34,#2a2145);border:1px solid #335;border-radius:20px;padding:18px;margin-bottom:14px}
+.hero h2{margin:0 0 6px;font-size:21px}
+.hero p{margin:0;color:#d8d8e8;line-height:1.5}
+.hero .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.hero .links a{background:#00d4aa;color:#04120e;padding:12px 16px;border-radius:999px;font-weight:800}
+.hero .links a.alt{background:transparent;color:#00d4aa;border:1px solid #00d4aa}
+.card{background:#151522;border:1px solid #28283e;border-radius:18px;padding:16px;margin:0 0 12px}
+.meta{display:flex;gap:10px;flex-wrap:wrap;color:#aaaac0;font-size:13px}
+.chip{color:#00d4aa;font-weight:800}
+.card h3{margin:9px 0 6px;font-size:19px;overflow-wrap:anywhere}
+.card p{margin:0;color:#c9c9da;line-height:1.5;overflow-wrap:anywhere}
+.row{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+a{color:#00d4aa;font-weight:800;text-decoration:none}
+.row a{padding:12px 0;min-height:48px;display:inline-flex;align-items:center}
+.fav{width:48px;height:48px;border-radius:50%;border:1px solid #33334d;background:#1d1d2e;color:#fff;font-size:22px;cursor:pointer;flex:0 0 auto}
+.fav.on{color:#ff4d7a;border-color:#ff4d7a}
+.state{text-align:center;color:#a7a7bd;padding:36px 12px;line-height:1.6}
+.state button{margin-top:12px;min-height:48px;padding:0 20px;border-radius:999px;border:0;background:#00d4aa;color:#04120e;font-weight:800;font-size:15px;cursor:pointer}
+.audio-card{background:#151522;border:1px solid #28283e;border-radius:18px;padding:16px;margin:0 0 12px}
+.audio-card h3{margin:0 0 4px;font-size:18px}
+.audio-card p{margin:0 0 12px;color:#a7a7bd}
+.audio-card a{display:inline-flex;align-items:center;min-height:48px;background:#1db954;color:#04120e;padding:0 18px;border-radius:999px}
+.player{position:fixed;left:10px;right:10px;bottom:calc(76px + env(safe-area-inset-bottom));z-index:6;background:#1e2a28;border:1px solid #2f5a50;border-radius:16px;padding:10px 14px;display:flex;gap:12px;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,.45);max-width:740px;margin:auto}
+.play{flex:0 0 auto;width:52px;height:52px;border-radius:50%;background:#00d4aa;color:#04120e;display:grid;place-items:center;font-size:20px;font-weight:900}
+.player b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.player span{color:#b9c9c5;font-size:13px}
+.player .swap{margin-left:auto;flex:0 0 auto;min-height:48px;padding:0 14px;border-radius:999px;border:1px solid #2f5a50;background:transparent;color:#00d4aa;font-weight:800;cursor:pointer}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:7;background:rgba(13,13,20,.98);border-top:1px solid #26263a;display:grid;grid-template-columns:repeat(5,1fr);padding-bottom:env(safe-area-inset-bottom)}
+nav button{min-height:64px;background:none;border:0;color:#aaaac0;font-size:12px;font-weight:700;cursor:pointer}
+nav button.on{color:#00d4aa}
+nav i{display:block;font-style:normal;font-size:21px;margin-bottom:3px}
+footer{color:#77778f;font-size:13px;text-align:center;padding:8px 0 4px;line-height:1.6}
 </style>
 </head>
 <body>
-
 <header>
-  <div class="header-row">
-    <div>
-      <h1>VeilleSage</h1>
-      <div class="subtitle">🚀 GitHub Le Labo  <span class="badge" id="article-count">0</span></div>
-    </div>
-    <div class="spacer"></div>
-  </div>
-  <div class="filter-bar" id="filter-bar">
-    <button class="filter-btn active" data-cat="all">🔥 Toutes</button>
-    <button class="filter-btn" data-cat="ia">🤖 IA</button>
-    <button class="filter-btn" data-cat="agents">🧠 Agents</button>
-    <button class="filter-btn" data-cat="outils">🔧 Outils</button>
-    <button class="filter-btn" data-cat="devops">⚙️ DevOps</button>
-    <button class="filter-btn" data-cat="open-source">📦 Open Source</button>
-    <button class="filter-btn" data-cat="ml">📊 ML</button>
-    <button class="filter-btn" data-cat="design/ui">🎨 Design/UI</button>
-    <button class="filter-btn" data-cat="web">🌐 Web</button>
-    <button class="filter-btn" data-cat="securite">🔒 Sécurité</button>
-    <button class="filter-btn" data-cat="data">📀 Data</button>
-    <button class="filter-btn" data-cat="image/vision">🖼️ Image</button>
-    <button class="filter-btn" data-cat="mobile">📱 Mobile</button>
-  </div>
+  <h1>VeilleSage</h1>
+  <div class="sub" id="subtitle">Toutes tes veilles · chargement…</div>
+  <input class="search" id="q" type="search" placeholder="Rechercher un sujet, un dépôt…" aria-label="Rechercher">
 </header>
-
-<main id="main">
-  <div class="loading">
-    <div class="spinner"></div>
-    <p>Chargement de la veille...</p>
-  </div>
+<div class="chips" id="chips" aria-label="Filtres par catégorie"></div>
+<main>
+  <section class="hero">
+    <h2>À écouter ce matin</h2>
+    <p>Veille IA et Veille GitHub, tous les matins. Le lecteur reste collé en bas, comme Spotify, pendant que tu fais défiler les cartes.</p>
+    <div class="links">
+      <a href="https://open.spotify.com/show/7nmUmJ0LD1RWZ4MFDONU7O" target="_blank" rel="noopener">Émission IA</a>
+      <a class="alt" href="https://open.spotify.com/show/2LUkRurDX86JX7XLwgxGay" target="_blank" rel="noopener">Émission GitHub</a>
+    </div>
+  </section>
+  <div id="list"><div class="state">Chargement de la veille…</div></div>
+  <footer>VeilleSage · mise à jour automatique chaque matin vers 7 h<br>Données : GitHub Search · Audios : Spotify</footer>
 </main>
 
-<footer>
-  <span class="footer-label">VeilleSage</span> · Mise à jour quotidienne à 7h · <span id="footer-date"></span>
-</footer>
+<div class="player">
+  <a class="play" id="playBtn" href="https://open.spotify.com/episode/2LFctQJDgW9oIWznAshgWA" target="_blank" rel="noopener" aria-label="Écouter sur Spotify">▶</a>
+  <div style="min-width:0"><b id="playTitle">Veille Tech / IA — 30 déc. 2026</b><span id="playMeta">5 min 20 · Spotify</span></div>
+  <button class="swap" id="swapBtn" type="button">GitHub</button>
+</div>
+
+<nav id="bottomNav" aria-label="Navigation">
+  <button data-view="today" class="on"><i>⌂</i>Aujourd’hui</button>
+  <button data-view="ia"><i>✦</i>IA</button>
+  <button data-view="github"><i>◆</i>GitHub</button>
+  <button data-view="audio"><i>▶</i>Audio</button>
+  <button data-view="favs"><i>♡</i>Favoris</button>
+</nav>
 
 <script>
-const DATA_URL = './actu.json';
-
-let allArticles = [];
-
-async function loadData(){
-  try{
-    const res=await fetch(DATA_URL+'?t='+Date.now());
-    if(!res.ok) throw new Error('HTTP '+res.status);
-    allArticles=await res.json();
-    renderArticles('all');
-  }catch(e){
-    document.getElementById('main').innerHTML=`
-      <div class="empty-state">
-        <div class="icon">📡</div>
-        <p>Aucune actu pour le moment.<br>Revenez demain à 7h !</p>
-      </div>`;
-    console.warn('VeilleSage:',e.message);
-  }
-}
-
-function normalizeCat(c){
-  const map={'ia':'ia','agents':'agents','outils':'outils','devops':'devops','ml':'ml',
-    'open-source':'open-source','open source':'open-source',
-    'design/ui':'design/ui','design-ui':'design/ui',
-    'web':'web','mobile':'mobile','data':'data',
-    'securite':'securite','security':'securite','sécurité':'securite',
-    'image/vision':'image/vision','image-vision':'image/vision','image':'image/vision',
-    'général':'general','general':'general'};
-  const k=c.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
-  return map[k]||k;
-}
-
-function renderArticles(filter){
-  const main=document.getElementById('main');
-  const count=document.getElementById('article-count');
-
-  let articles=filter==='all'?allArticles:allArticles.filter(a=>normalizeCat(a.categorie)===filter);
-
-  // Grouper par date
-  const groups={};
-  // Trier par date décroissante
-  const sorted=[...articles].sort((a,b)=>new Date(b.date)-new Date(a.date));
-  for(const a of sorted){
-    const d=a.date;
-    if(!groups[d]) groups[d]=[];
-    groups[d].push(a);
-  }
-
-  count.textContent=allArticles.length;
-
-  const dates=Object.keys(groups).sort().reverse();
-  if(dates.length===0){
-    main.innerHTML=`<div class="empty-state"><div class="icon">🔍</div><p>Aucun article dans cette catégorie.</p></div>`;
-    return;
-  }
-
-  let html='';
-  for(const date of dates){
-    const formatted=formatDate(date);
-    html+=`<div class="date-group"><div class="date-heading">${formatted}</div>`;
-    for(const a of groups[date]){
-      const catClass=getCatClass(a.categorie);
-      const stars=Number(a.stars)>0?`⭐ ${formatStars(a.stars)}`:'';
-
-      html+=`<div class="card" data-cat="${a.categorie}">
-        <div class="card-header" onclick="this.parentElement.classList.toggle('open')">
-          <div class="card-left">
-            <div class="card-category ${catClass}">${a.categorie||'Général'}</div>
-            <div class="card-title">${a.titre}</div>
-            ${a.description?'<p class="card-desc">'+a.description+'</p>':''}
-            <div class="card-meta">
-              ${stars?'<span class="stars">'+stars+'</span>':''}
-              ${a.lang?'<span class="lang">🔷 '+a.lang+'</span>':''}
-              <span>📅 ${formatDateShort(a.date)}</span>
-            </div>
-          </div>
-          <div class="card-arrow">▾</div>
-        </div>
-        <div class="card-body">
-          <div class="card-stats">
-            ${a.forks>0?'🍴 '+a.forks+' forks':''}
-            ${a.issues>0?'🔧 '+a.issues+' issues':''}
-            ${a.license?'📜 '+a.license:''}
-          </div>
-          <a class="visit-link" href="${a.url}" target="_blank" rel="noopener">🔗 Voir sur GitHub</a>
-          <span class="date-badge">Ajouté le ${formatDateShort(a.date_added||a.date)}</span>
-        </div>
-      </div>`;
-    }
-    html+='</div>';
-  }
-  main.innerHTML=html;
-}
-
-function formatDate(d){const o=new Date(d+'T00:00:00');const now=new Date();const diff=(now-o)/(86400000);if(diff<1&&o.getDate()===now.getDate())return "📌 Aujourd'hui";if(diff<2&&diff>=1)return '📌 Hier';return o.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}
-function formatDateShort(d){const o=new Date(d+'T00:00:00');return o.toLocaleDateString('fr-FR',{day:'numeric',month:'short'})}
-function formatStars(n){if(n>=1000)return (n/1000).toFixed(n>=10000?0:1)+'k';return String(n)}
-function getCatClass(c){const m={'ia':'cat-ia','agents':'cat-agents','outils':'cat-outils','devops':'cat-devops','ml':'cat-ml','open-source':'cat-open-source','open source':'cat-open-source','design/ui':'cat-design/ui','design-ui':'cat-design/ui','web':'cat-web','securite':'cat-securite','security':'cat-securite','sécurité':'cat-sécurité','data':'cat-data','image/vision':'cat-image/vision','image-vision':'cat-image/vision','mobile':'cat-mobile','général':'cat-defaut','general':'cat-defaut'};const k=c.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');return m[k]||'cat-defaut'}
-
-// Filtres
-document.querySelectorAll('.filter-btn').forEach(btn=>{
-  btn.addEventListener('click',function(){
-    document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
-    this.classList.add('active');
-    renderArticles(this.dataset.cat);
-  });
+"use strict";
+const EPISODES = [
+  {title:"Veille Tech / IA — 30 déc. 2026", meta:"5 min 20 · Spotify", url:"https://open.spotify.com/episode/2LFctQJDgW9oIWznAshgWA", swap:"GitHub"},
+  {title:"Veille GitHub — 30 déc. 2026", meta:"4 min 36 · Spotify", url:"https://open.spotify.com/episode/5lrWuK1L5foUtjIl6Am8Tt", swap:"IA"}
+];
+let epIndex = 0;
+const playBtn=document.getElementById('playBtn'), playTitle=document.getElementById('playTitle'),
+      playMeta=document.getElementById('playMeta'), swapBtn=document.getElementById('swapBtn');
+swapBtn.addEventListener('click',()=>{
+  epIndex = 1-epIndex;
+  const e=EPISODES[epIndex];
+  playBtn.href=e.url; playTitle.textContent=e.title; playMeta.textContent=e.meta; swapBtn.textContent=e.swap;
 });
 
-// Date footer
-document.getElementById('footer-date').textContent=new Date().toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'});
+const list=document.getElementById('list'), chipsEl=document.getElementById('chips'),
+      q=document.getElementById('q'), subtitle=document.getElementById('subtitle');
+let items=[], view='today', cat='all';
+let favs=new Set();
+try{ favs=new Set(JSON.parse(localStorage.getItem('veillesage-favs')||'[]')); }catch(e){}
+function saveFavs(){ try{ localStorage.setItem('veillesage-favs',JSON.stringify([...favs])); }catch(e){} }
+function esc(s){ const d=document.createElement('div'); d.textContent=s==null?'':String(s); return d.innerHTML; }
+function fmtStars(n){ n=Number(n)||0; return n>=1000 ? (n/1000).toFixed(n>=10000?0:1).replace('.',',')+'k' : String(n); }
 
-loadData();
+function audioView(){
+  list.innerHTML = `
+    <div class="audio-card"><h3>Veille Tech / IA avec Jarvis</h3>
+      <p>Épisode du 30 déc. 2026 · 5 min 20</p>
+      <a href="https://open.spotify.com/episode/2LFctQJDgW9oIWznAshgWA" target="_blank" rel="noopener">▶ Écouter l’épisode</a>
+      <p style="margin-top:12px"><a href="https://open.spotify.com/show/7nmUmJ0LD1RWZ4MFDONU7O" target="_blank" rel="noopener" style="background:none;color:#00d4aa;padding:0">Tous les épisodes IA →</a></p></div>
+    <div class="audio-card"><h3>Veille GitHub avec Jarvis</h3>
+      <p>Épisode du 30 déc. 2026 · 4 min 36</p>
+      <a href="https://open.spotify.com/episode/5lrWuK1L5foUtjIl6Am8Tt" target="_blank" rel="noopener">▶ Écouter l’épisode</a>
+      <p style="margin-top:12px"><a href="https://open.spotify.com/show/2LUkRurDX86JX7XLwgxGay" target="_blank" rel="noopener" style="background:none;color:#00d4aa;padding:0">Tous les épisodes GitHub →</a></p></div>`;
+}
+
+function render(){
+  if(view==='audio'){ audioView(); return; }
+  const s=q.value.trim().toLowerCase();
+  let rows=items.filter(a=>{
+    if(view==='ia' && !['IA','Agents','Image/Vision'].includes(a.categorie)) return false;
+    if(view==='favs' && !favs.has(a.url)) return false;
+    if(cat!=='all' && a.categorie!==cat) return false;
+    if(s && !((a.titre+' '+(a.description||'')+' '+(a.lang||'')).toLowerCase().includes(s))) return false;
+    return true;
+  });
+  if(view==='today') rows=[...rows].sort((a,b)=>(b.stars||0)-(a.stars||0));
+  if(!rows.length){
+    list.innerHTML='<div class="state">'+(view==='favs'
+      ? 'Aucun favori pour le moment.<br>Touche le ♡ sur une carte pour la garder ici.'
+      : 'Aucun résultat pour ce filtre.')+'</div>';
+    return;
+  }
+  list.innerHTML=rows.map(a=>`
+    <article class="card">
+      <div class="meta"><span class="chip">${esc(a.categorie||'Général')}</span><span>★ ${fmtStars(a.stars)}</span>${a.lang?'<span>'+esc(a.lang)+'</span>':''}${a.license?'<span>'+esc(a.license)+'</span>':''}</div>
+      <h3>${esc(a.titre)}</h3>
+      ${a.description?'<p>'+esc(a.description)+'</p>':''}
+      <div class="row"><a href="${esc(a.url)}" target="_blank" rel="noopener">Voir sur GitHub →</a>
+      <button class="fav ${favs.has(a.url)?'on':''}" data-url="${esc(a.url)}" aria-label="Favori">${favs.has(a.url)?'♥':'♡'}</button></div>
+    </article>`).join('');
+  list.querySelectorAll('.fav').forEach(b=>b.addEventListener('click',()=>{
+    const u=b.dataset.url;
+    if(favs.has(u)) favs.delete(u); else favs.add(u);
+    saveFavs(); render();
+  }));
+}
+
+function buildChips(){
+  const cats=['all',...new Set(items.map(a=>a.categorie).filter(Boolean))];
+  chipsEl.innerHTML=cats.map(c=>`<button data-c="${esc(c)}" class="${c===cat?'on':''}">${c==='all'?'Toutes':esc(c)}</button>`).join('');
+  chipsEl.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+    cat=b.dataset.c; buildChips(); render();
+  }));
+}
+
+document.querySelectorAll('#bottomNav button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('#bottomNav button').forEach(x=>x.classList.remove('on'));
+  b.classList.add('on'); view=b.dataset.view; render();
+  window.scrollTo({top:0,behavior:'smooth'});
+}));
+q.addEventListener('input',render);
+
+async function load(){
+  try{
+    const res=await fetch('./actu.json?t='+Date.now());
+    if(!res.ok) throw new Error('HTTP '+res.status);
+    items=await res.json();
+    if(!Array.isArray(items) || !items.length) throw new Error('vide');
+    const d=items[0].date_added||items[0].date||'';
+    subtitle.textContent='Toutes tes veilles · '+items.length+' dépôts · données du '+d.split('-').reverse().join('/');
+    buildChips(); render();
+  }catch(e){
+    subtitle.textContent='Toutes tes veilles';
+    list.innerHTML='<div class="state">Impossible de charger les données pour le moment.<br><button onclick="load()">Réessayer</button></div>';
+  }
+}
+load();
 </script>
 </body>
 </html>
