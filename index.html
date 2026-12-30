@@ -2,190 +2,152 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0b0b12">
-<meta name="description" content="VeilleSage — toutes les veilles de Rachid : IA, GitHub, outils, mobile, sécurité, et les audios du matin.">
-<title>VeilleSage — Toutes tes veilles</title>
-<link rel="manifest" href="manifest.webmanifest">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VeilleSage — IA, GitHub, Réparation</title>
+<meta name="description" content="Les veilles du matin de Rachid : IA, GitHub et réparation téléphone. Mini-articles en français, sources vérifiées, audios Spotify.">
+<meta name="theme-color" content="#f7f4ee">
+<link rel="manifest" href="./manifest.webmanifest">
 <style>
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#0b0b12;color:#f2f2f7;padding-bottom:calc(158px + env(safe-area-inset-bottom));overflow-x:hidden}
-header{position:sticky;top:0;z-index:5;background:rgba(11,11,18,.95);backdrop-filter:blur(14px);padding:calc(12px + env(safe-area-inset-top)) 16px 10px;border-bottom:1px solid #26263a}
-h1{margin:0;font-size:26px;letter-spacing:-.3px;background:linear-gradient(135deg,#00d4aa,#f0b429);-webkit-background-clip:text;background-clip:text;color:transparent}
-.sub{color:#a7a7bd;font-size:14px;margin-top:3px}
-.search{width:100%;margin-top:12px;padding:14px 16px;border-radius:14px;border:1px solid #33334d;background:#171725;color:#fff;font-size:16px;min-height:52px}
-.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 16px 4px;scrollbar-width:none;max-width:760px;margin:auto}
-.chips::-webkit-scrollbar{display:none}
-.chips button{flex:0 0 auto;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #33334d;background:#171725;color:#ddd;font-weight:700;font-size:14px;cursor:pointer}
-.chips button.on{background:#00d4aa;color:#04120e;border-color:#00d4aa}
-main{padding:14px 16px;max-width:760px;margin:auto}
-.hero{background:linear-gradient(135deg,#123c34,#2a2145);border:1px solid #335;border-radius:20px;padding:18px;margin-bottom:14px}
-.hero h2{margin:0 0 6px;font-size:21px}
-.hero p{margin:0;color:#d8d8e8;line-height:1.5}
-.hero .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
-.hero .links a{background:#00d4aa;color:#04120e;padding:12px 16px;border-radius:999px;font-weight:800}
-.hero .links a.alt{background:transparent;color:#00d4aa;border:1px solid #00d4aa}
-.card{background:#151522;border:1px solid #28283e;border-radius:18px;padding:16px;margin:0 0 12px}
-.meta{display:flex;gap:10px;flex-wrap:wrap;color:#aaaac0;font-size:13px}
-.chip{color:#00d4aa;font-weight:800}
-.card h3{margin:9px 0 6px;font-size:19px;overflow-wrap:anywhere}
-.card p{margin:0;color:#c9c9da;line-height:1.5;overflow-wrap:anywhere}
-.row{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
-a{color:#00d4aa;font-weight:800;text-decoration:none}
-.row a{padding:12px 0;min-height:48px;display:inline-flex;align-items:center}
-.fav{width:48px;height:48px;border-radius:50%;border:1px solid #33334d;background:#1d1d2e;color:#fff;font-size:22px;cursor:pointer;flex:0 0 auto}
-.fav.on{color:#ff4d7a;border-color:#ff4d7a}
-.state{text-align:center;color:#a7a7bd;padding:36px 12px;line-height:1.6}
-.state button{margin-top:12px;min-height:48px;padding:0 20px;border-radius:999px;border:0;background:#00d4aa;color:#04120e;font-weight:800;font-size:15px;cursor:pointer}
-.audio-card{background:#151522;border:1px solid #28283e;border-radius:18px;padding:16px;margin:0 0 12px}
-.audio-card h3{margin:0 0 4px;font-size:18px}
-.audio-card p{margin:0 0 12px;color:#a7a7bd}
-.audio-card a{display:inline-flex;align-items:center;min-height:48px;background:#1db954;color:#04120e;padding:0 18px;border-radius:999px}
-.player{position:fixed;left:10px;right:10px;bottom:calc(76px + env(safe-area-inset-bottom));z-index:6;background:#1e2a28;border:1px solid #2f5a50;border-radius:16px;padding:10px 14px;display:flex;gap:12px;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,.45);max-width:740px;margin:auto}
-.play{flex:0 0 auto;width:52px;height:52px;border-radius:50%;background:#00d4aa;color:#04120e;display:grid;place-items:center;font-size:20px;font-weight:900}
-.player b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.player span{color:#b9c9c5;font-size:13px}
-.player .swap{margin-left:auto;flex:0 0 auto;min-height:48px;padding:0 14px;border-radius:999px;border:1px solid #2f5a50;background:transparent;color:#00d4aa;font-weight:800;cursor:pointer}
-nav{position:fixed;left:0;right:0;bottom:0;z-index:7;background:rgba(13,13,20,.98);border-top:1px solid #26263a;display:grid;grid-template-columns:repeat(5,1fr);padding-bottom:env(safe-area-inset-bottom)}
-nav button{min-height:64px;background:none;border:0;color:#aaaac0;font-size:12px;font-weight:700;cursor:pointer}
-nav button.on{color:#00d4aa}
-nav i{display:block;font-style:normal;font-size:21px;margin-bottom:3px}
-footer{color:#77778f;font-size:13px;text-align:center;padding:8px 0 4px;line-height:1.6}
+:root{
+  --paper:#f7f4ee; --paper2:#efe9df; --ink:#17150f; --ink2:#5c574c; --ink3:#8a8474;
+  --line:rgba(23,21,15,.10);
+  --ia:#6c4bd8; --gh:#0f6b4f; --rep:#c24e1f;
+  --accent:var(--ia);
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --ease:cubic-bezier(.22,.9,.28,1);
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.5;
+  padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+::selection{background:var(--accent);color:#fff}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+header{padding:calc(28px + env(safe-area-inset-top)) 0 0}
+.kicker{display:flex;justify-content:space-between;align-items:baseline;gap:12px;
+  font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink3);font-weight:600}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(44px,11vw,64px);
+  letter-spacing:-.02em;line-height:1.02;margin:10px 0 6px}
+h1 em{font-style:italic;color:var(--accent);transition:color .4s var(--ease)}
+.dek{color:var(--ink2);font-size:16px;max-width:34em}
+.rule{height:1px;background:var(--ink);margin:22px 0 0;position:relative}
+.rule::after{content:"";position:absolute;left:0;top:3px;width:64px;height:3px;background:var(--accent);transition:background .4s var(--ease)}
+nav.tabs{position:sticky;top:0;z-index:20;margin:18px -20px 0;padding:10px 20px;
+  background:rgba(247,244,238,.86);
+  -webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);
+  border-bottom:1px solid var(--line)}
+.seg{display:flex;background:var(--paper2);border-radius:999px;padding:4px;gap:2px}
+.seg button{flex:1;border:0;background:transparent;font:600 14.5px var(--sans);color:var(--ink2);
+  padding:11px 4px;border-radius:999px;cursor:pointer;transition:all .35s var(--ease);white-space:nowrap}
+.seg button[aria-selected="true"]{background:var(--ink);color:var(--paper);box-shadow:0 6px 18px rgba(23,21,15,.22)}
+.seg button:active{transform:scale(.97)}
+.audio{margin:22px 0 4px;display:flex;align-items:center;gap:14px;background:var(--ink);
+  color:var(--paper);border-radius:20px;padding:16px 18px;
+  box-shadow:0 18px 36px -18px rgba(23,21,15,.55);transition:transform .35s var(--ease)}
+.audio:active{transform:scale(.985)}
+.audio .play{flex:0 0 auto;width:48px;height:48px;border-radius:50%;background:var(--accent);
+  display:grid;place-items:center;transition:background .4s var(--ease)}
+.audio .play svg{width:18px;height:18px;fill:#fff;margin-left:2px}
+.audio .t{flex:1;min-width:0}
+.audio .t small{display:block;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;opacity:.6;font-weight:700}
+.audio .t strong{display:block;font-family:var(--serif);font-size:17px;font-weight:600;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.audio .d{font-size:13px;opacity:.65;font-variant-numeric:tabular-nums}
+section.feed{padding:8px 0 0;animation:rise .5s var(--ease) both}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.edition{display:flex;justify-content:space-between;align-items:baseline;margin:20px 0 4px;
+  font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink3);font-weight:600}
+article{padding:24px 0;border-bottom:1px solid var(--line)}
+article .meta{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:11px;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--accent);transition:color .4s var(--ease)}
+article .meta .when{color:var(--ink3);letter-spacing:.04em;text-transform:none;font-weight:600}
+article h2{font-family:var(--serif);font-weight:600;letter-spacing:-.015em;line-height:1.16;margin:8px 0 8px}
+article p{color:var(--ink2);font-size:15.5px}
+article .src{margin-top:12px;display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--ink)}
+article .src .arr{color:var(--accent);transition:transform .3s var(--ease),color .4s var(--ease)}
+article a.card{display:block}
+article a.card:active h2{opacity:.55}
+@media(hover:hover){article a.card:hover .arr{transform:translate(3px,-3px)}}
+article.lead{padding-top:18px}
+article.lead h2{font-size:clamp(28px,7.4vw,38px)}
+article.lead p{font-size:17px}
+article:not(.lead) h2{font-size:21px}
+.stars{font-variant-numeric:tabular-nums;color:var(--ink3);font-weight:600;letter-spacing:0;text-transform:none}
+footer{padding:34px 0 10px;color:var(--ink3);font-size:13px;text-align:center}
+footer .fleuron{font-family:var(--serif);font-size:20px;color:var(--accent);transition:color .4s var(--ease)}
+.state{padding:56px 0;text-align:center;color:var(--ink2);font-family:var(--serif);font-size:19px;font-style:italic}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<header>
-  <h1>VeilleSage</h1>
-  <div class="sub" id="subtitle">Toutes tes veilles · chargement…</div>
-  <input class="search" id="q" type="search" placeholder="Rechercher un sujet, un dépôt…" aria-label="Rechercher">
-</header>
-<div class="chips" id="chips" aria-label="Filtres par catégorie"></div>
-<main>
-  <section class="hero">
-    <h2>À écouter ce matin</h2>
-    <p>Veille IA et Veille GitHub, tous les matins. Le lecteur reste collé en bas, comme Spotify, pendant que tu fais défiler les cartes.</p>
-    <div class="links">
-      <a href="https://open.spotify.com/show/7nmUmJ0LD1RWZ4MFDONU7O" target="_blank" rel="noopener">Émission IA</a>
-      <a class="alt" href="https://open.spotify.com/show/2LUkRurDX86JX7XLwgxGay" target="_blank" rel="noopener">Émission GitHub</a>
+<div class="wrap">
+  <header>
+    <div class="kicker"><span>Édition du matin</span><span id="today"></span></div>
+    <h1>Veille<em>Sage</em></h1>
+    <p class="dek">Trois veilles, en français, l’essentiel seulement : intelligence artificielle, GitHub, et la réparation téléphone.</p>
+    <div class="rule"></div>
+  </header>
+  <nav class="tabs" aria-label="Veilles">
+    <div class="seg" role="tablist">
+      <button role="tab" data-tab="ia" aria-selected="true">IA</button>
+      <button role="tab" data-tab="github" aria-selected="false">GitHub</button>
+      <button role="tab" data-tab="reparation" aria-selected="false">Réparation</button>
     </div>
-  </section>
-  <div id="list"><div class="state">Chargement de la veille…</div></div>
-  <footer>VeilleSage · mise à jour automatique chaque matin vers 7 h<br>Données : GitHub Search · Audios : Spotify</footer>
-</main>
-
-<div class="player">
-  <a class="play" id="playBtn" href="https://open.spotify.com/episode/2LFctQJDgW9oIWznAshgWA" target="_blank" rel="noopener" aria-label="Écouter sur Spotify">▶</a>
-  <div style="min-width:0"><b id="playTitle">Veille Tech / IA — 30 déc. 2026</b><span id="playMeta">5 min 20 · Spotify</span></div>
-  <button class="swap" id="swapBtn" type="button">GitHub</button>
+  </nav>
+  <main id="main"><div class="state">On prépare l’édition…</div></main>
+  <footer>
+    <div class="fleuron">❦</div>
+    <p>Mini-articles rédigés en français, chaque info sourcée et datée.<br>Mise à jour chaque matin.</p>
+  </footer>
 </div>
-
-<nav id="bottomNav" aria-label="Navigation">
-  <button data-view="today" class="on"><i>⌂</i>Aujourd’hui</button>
-  <button data-view="ia"><i>✦</i>IA</button>
-  <button data-view="github"><i>◆</i>GitHub</button>
-  <button data-view="audio"><i>▶</i>Audio</button>
-  <button data-view="favs"><i>♡</i>Favoris</button>
-</nav>
-
 <script>
-"use strict";
-const EPISODES = [
-  {title:"Veille Tech / IA — 30 déc. 2026", meta:"5 min 20 · Spotify", url:"https://open.spotify.com/episode/2LFctQJDgW9oIWznAshgWA", swap:"GitHub"},
-  {title:"Veille GitHub — 30 déc. 2026", meta:"4 min 36 · Spotify", url:"https://open.spotify.com/episode/5lrWuK1L5foUtjIl6Am8Tt", swap:"IA"}
-];
-let epIndex = 0;
-const playBtn=document.getElementById('playBtn'), playTitle=document.getElementById('playTitle'),
-      playMeta=document.getElementById('playMeta'), swapBtn=document.getElementById('swapBtn');
-swapBtn.addEventListener('click',()=>{
-  epIndex = 1-epIndex;
-  const e=EPISODES[epIndex];
-  playBtn.href=e.url; playTitle.textContent=e.title; playMeta.textContent=e.meta; swapBtn.textContent=e.swap;
-});
-
-const list=document.getElementById('list'), chipsEl=document.getElementById('chips'),
-      q=document.getElementById('q'), subtitle=document.getElementById('subtitle');
-let items=[], view='today', cat='all';
-let favs=new Set();
-try{ favs=new Set(JSON.parse(localStorage.getItem('veillesage-favs')||'[]')); }catch(e){}
-function saveFavs(){ try{ localStorage.setItem('veillesage-favs',JSON.stringify([...favs])); }catch(e){} }
-function esc(s){ const d=document.createElement('div'); d.textContent=s==null?'':String(s); return d.innerHTML; }
-function fmtStars(n){ n=Number(n)||0; return n>=1000 ? (n/1000).toFixed(n>=10000?0:1).replace('.',',')+'k' : String(n); }
-
-function audioView(){
-  list.innerHTML = `
-    <div class="audio-card"><h3>Veille Tech / IA avec Jarvis</h3>
-      <p>Épisode du 30 déc. 2026 · 5 min 20</p>
-      <a href="https://open.spotify.com/episode/2LFctQJDgW9oIWznAshgWA" target="_blank" rel="noopener">▶ Écouter l’épisode</a>
-      <p style="margin-top:12px"><a href="https://open.spotify.com/show/7nmUmJ0LD1RWZ4MFDONU7O" target="_blank" rel="noopener" style="background:none;color:#00d4aa;padding:0">Tous les épisodes IA →</a></p></div>
-    <div class="audio-card"><h3>Veille GitHub avec Jarvis</h3>
-      <p>Épisode du 30 déc. 2026 · 4 min 36</p>
-      <a href="https://open.spotify.com/episode/5lrWuK1L5foUtjIl6Am8Tt" target="_blank" rel="noopener">▶ Écouter l’épisode</a>
-      <p style="margin-top:12px"><a href="https://open.spotify.com/show/2LUkRurDX86JX7XLwgxGay" target="_blank" rel="noopener" style="background:none;color:#00d4aa;padding:0">Tous les épisodes GitHub →</a></p></div>`;
+const ACCENTS={ia:"#6c4bd8",github:"#0f6b4f",reparation:"#c24e1f"};
+const LABELS={ia:"Intelligence artificielle",github:"GitHub",reparation:"Réparation téléphone"};
+let DATA=null,current="ia";
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function fmtDate(iso){const d=new Date(iso+"T12:00:00");if(isNaN(d))return iso;
+  return d.toLocaleDateString("fr-FR",{day:"numeric",month:"long"});}
+document.getElementById("today").textContent=
+  new Date().toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"});
+function audioStrip(tab){
+  const a=DATA.audios&&DATA.audios[tab]; if(!a)return"";
+  return `<a class="audio" href="${esc(a.url)}" target="_blank" rel="noopener">
+    <span class="play"><svg viewBox="0 0 24 24"><path d="M6 3.8v16.4c0 .9 1 1.5 1.8 1L21 13a1.2 1.2 0 0 0 0-2L7.8 2.8C7 2.3 6 2.9 6 3.8z"/></svg></span>
+    <span class="t"><small>Écouter · Spotify</small><strong>${esc(a.titre)}</strong></span>
+    <span class="d">${esc(a.duree||"")}</span></a>`;
 }
-
-function render(){
-  if(view==='audio'){ audioView(); return; }
-  const s=q.value.trim().toLowerCase();
-  let rows=items.filter(a=>{
-    if(view==='ia' && !['IA','Agents','Image/Vision'].includes(a.categorie)) return false;
-    if(view==='favs' && !favs.has(a.url)) return false;
-    if(cat!=='all' && a.categorie!==cat) return false;
-    if(s && !((a.titre+' '+(a.description||'')+' '+(a.lang||'')).toLowerCase().includes(s))) return false;
-    return true;
-  });
-  if(view==='today') rows=[...rows].sort((a,b)=>(b.stars||0)-(a.stars||0));
-  if(!rows.length){
-    list.innerHTML='<div class="state">'+(view==='favs'
-      ? 'Aucun favori pour le moment.<br>Touche le ♡ sur une carte pour la garder ici.'
-      : 'Aucun résultat pour ce filtre.')+'</div>';
-    return;
-  }
-  list.innerHTML=rows.map(a=>`
-    <article class="card">
-      <div class="meta"><span class="chip">${esc(a.categorie||'Général')}</span><span>★ ${fmtStars(a.stars)}</span>${a.lang?'<span>'+esc(a.lang)+'</span>':''}${a.license?'<span>'+esc(a.license)+'</span>':''}</div>
-      <h3>${esc(a.titre)}</h3>
-      ${a.description?'<p>'+esc(a.description)+'</p>':''}
-      <div class="row"><a href="${esc(a.url)}" target="_blank" rel="noopener">Voir sur GitHub →</a>
-      <button class="fav ${favs.has(a.url)?'on':''}" data-url="${esc(a.url)}" aria-label="Favori">${favs.has(a.url)?'♥':'♡'}</button></div>
-    </article>`).join('');
-  list.querySelectorAll('.fav').forEach(b=>b.addEventListener('click',()=>{
-    const u=b.dataset.url;
-    if(favs.has(u)) favs.delete(u); else favs.add(u);
-    saveFavs(); render();
-  }));
+function articleHTML(a,i){
+  const stars=a.stars?`<span class="stars">★ ${Number(a.stars).toLocaleString("fr-FR")}</span>`:"";
+  return `<article class="${i===0?"lead":""}">
+    <a class="card" href="${esc(a.url)}" target="_blank" rel="noopener">
+      <div class="meta"><span>${esc(a.tag||LABELS[current])}</span>${stars}
+        <span class="when">${fmtDate(a.date)}</span></div>
+      <h2>${esc(a.titre)}</h2><p>${esc(a.resume)}</p>
+      <span class="src">Lire sur ${esc(a.source)} <span class="arr">↗</span></span>
+    </a></article>`;
 }
-
-function buildChips(){
-  const cats=['all',...new Set(items.map(a=>a.categorie).filter(Boolean))];
-  chipsEl.innerHTML=cats.map(c=>`<button data-c="${esc(c)}" class="${c===cat?'on':''}">${c==='all'?'Toutes':esc(c)}</button>`).join('');
-  chipsEl.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
-    cat=b.dataset.c; buildChips(); render();
-  }));
+function render(tab){
+  current=tab;
+  document.documentElement.style.setProperty("--accent",ACCENTS[tab]);
+  document.querySelectorAll(".seg button").forEach(b=>
+    b.setAttribute("aria-selected",b.dataset.tab===tab?"true":"false"));
+  const items=(DATA.sections&&DATA.sections[tab])||[];
+  const main=document.getElementById("main");
+  if(!items.length){main.innerHTML=audioStrip(tab)+`<div class="state">Rien de nouveau ce matin dans cette veille.</div>`;return;}
+  main.innerHTML=audioStrip(tab)+
+    `<section class="feed">
+       <div class="edition"><span>${LABELS[tab]}</span><span>${items.length} articles</span></div>
+       ${items.map(articleHTML).join("")}
+     </section>`;
+  history.replaceState(null,"","#"+tab);
 }
-
-document.querySelectorAll('#bottomNav button').forEach(b=>b.addEventListener('click',()=>{
-  document.querySelectorAll('#bottomNav button').forEach(x=>x.classList.remove('on'));
-  b.classList.add('on'); view=b.dataset.view; render();
-  window.scrollTo({top:0,behavior:'smooth'});
-}));
-q.addEventListener('input',render);
-
-async function load(){
-  try{
-    const res=await fetch('./actu.json?t='+Date.now());
-    if(!res.ok) throw new Error('HTTP '+res.status);
-    items=await res.json();
-    if(!Array.isArray(items) || !items.length) throw new Error('vide');
-    const d=items[0].date_added||items[0].date||'';
-    subtitle.textContent='Toutes tes veilles · '+items.length+' dépôts · données du '+d.split('-').reverse().join('/');
-    buildChips(); render();
-  }catch(e){
-    subtitle.textContent='Toutes tes veilles';
-    list.innerHTML='<div class="state">Impossible de charger les données pour le moment.<br><button onclick="load()">Réessayer</button></div>';
-  }
-}
-load();
+document.querySelectorAll(".seg button").forEach(b=>
+  b.addEventListener("click",()=>{render(b.dataset.tab);window.scrollTo({top:0,behavior:"smooth"});}));
+fetch("./actu.json?v="+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json();})
+  .then(d=>{DATA=d;const h=location.hash.slice(1);render(ACCENTS[h]?h:"ia");})
+  .catch(()=>{document.getElementById("main").innerHTML=
+    `<div class="state">L’édition du jour n’a pas pu se charger. Réessaie dans un instant.</div>`;});
 </script>
 </body>
 </html>
