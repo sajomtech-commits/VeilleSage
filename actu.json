@@ -1,1 +1,190 @@
-{"audios":{"github":{"duree":"4 min 36","titre":"Veille GitHub avec Jarvis — 30 décembre 2026","url":"https://open.spotify.com/episode/5lrWuK1L5foUtjIl6Am8Tt"},"ia":{"duree":"5 min 20","titre":"Veille Tech / IA avec Jarvis — 30 décembre 2026","url":"https://open.spotify.com/episode/2LFctQJDgW9oIWznAshgWA"}},"sections":{"github":[{"date":"2026-12-30","resume":"Agent vocal et visuel open source pour macOS, compatible avec différents modèles d'IA, qui observe l'écran et exécute les actions demandées à la voix. C'est le type d'outil qui pourrait permettre de piloter un ordinateur presque sans toucher au clavier ni à la souris. Le dépôt, créé le 15 décembre 2026, a connu une croissance particulièrement rapide.","source":"GitHub","stars":47310,"tag":"Python · agent vocal","titre":"walidboulanouar/freefall — parle à ton ordinateur, il clique pour toi","url":"https://github.com/walidboulanouar/freefall"},{"date":"2026-12-30","resume":"Le projet affirme pouvoir exécuter iOS sans modification dans une application Android ordinaire, sans root ni émulation, avec aussi iPadOS, macOS, watchOS et tvOS. Pour un réparateur téléphone, c'est un dépôt à suivre de près, tout en gardant un œil critique sur les promesses techniques et les limites réelles.","source":"GitHub","stars":23683,"tag":"C++ · mobile","titre":"tiann/iDroid — faire tourner iOS nativement sur Android","url":"https://github.com/tiann/iDroid"},{"date":"2026-12-30","resume":"Solution de bureau à distance annoncée comme très rapide, avec un hôte natif de seulement 0,5 Mo pour macOS, Windows et Linux, utilisable via Tailscale ou le réseau local. Elle peut servir à accéder à l'ordinateur de l'atelier depuis chez soi ou depuis un autre poste, avec une faible latence.","source":"GitHub","stars":20226,"tag":"C · bureau à distance","titre":"LewisOrton/tailremote — bureau à distance ultra-léger via Tailscale","url":"https://github.com/LewisOrton/tailremote"},{"date":"2026-12-30","resume":"Microsoft teste ici l'idée inverse des agents très encadrés : un seul outil bash, un prompt d'environ 200 mots, un contexte géré par le modèle lui-même et un compteur de contexte, de coût et de temps. L'objectif est de vérifier si les modèles les plus puissants travaillent mieux lorsqu'on leur laisse davantage de liberté.","source":"GitHub","stars":15287,"tag":"Python · agent de code","titre":"microsoft/FreeHand — un agent de code presque sans cadre imposé","url":"https://github.com/microsoft/FreeHand"},{"date":"2026-12-30","resume":"Outil local et gratuit qui transforme des liens TikTok, Instagram ou YouTube en projets modifiables, avec plus de 200 modèles et une compatibilité annoncée avec plus de 20 agents, dont Codex et Claude Code. Il peut intéresser la création de contenus pour présenter des réparations, des téléphones à vendre ou les coulisses de l'atelier.","source":"GitHub","stars":13458,"tag":"TypeScript · vidéo IA","titre":"PopostAI/popost — refaire des vidéos virales avec des agents IA","url":"https://github.com/PopostAI/popost"},{"date":"2026-12-30","resume":"Projet matériel qui transforme la radio Wi-Fi d'un ESP32-S3 en téléphone LTE logiciel, sans puce modem ni carte SIM physique, avec SoftSIM et de vraies connexions IP, UDP et TCP. Il comprend aussi un scanner de cellules en réception seule : une expérimentation fascinante autour des réseaux mobiles.","source":"GitHub","stars":12387,"tag":"C · télécoms et embarqué","titre":"jonathanmuller/NoModem — de la LTE sur un ESP32-S3 à 5 dollars","url":"https://github.com/jonathanmuller/NoModem"},{"date":"2026-12-30","resume":"Interface multiplateforme qui affiche les agents Claude Code, Codex et pi sous forme de conversations, indique lequel attend une réponse et permet de répondre depuis l'ordinateur ou le téléphone. Alma possède aussi son propre agent, compatible avec plusieurs fournisseurs de modèles, les skills, MCP, un navigateur intégré et une mémoire locale.","source":"GitHub","stars":8172,"tag":"Go · agents IA","titre":"yetone/alma — piloter ses agents IA depuis son téléphone","url":"https://github.com/yetone/alma"}],"ia":[{"date":"2026-12-30","resume":"La version 0.35.0 de Qwen Code, publiée le 30 décembre, ajoute « Send now » et « Send all now » dans les sessions Managed Agent : un message en attente interrompt le flux en cours pour réorienter l'agent sans attendre la fin de sa réponse. Très pratique pour stopper un agent parti sur une mauvaise piste avant qu'il n'édite des fichiers, même si les notes ne précisent pas le sort des appels d'outils déjà lancés.","source":"Automater News","tag":"Agents","titre":"Qwen Code 0.35.0 : corriger un agent en pleine réponse","url":"https://automater.ai/news/qwen-code-0-35-0-send-now-queued-correction/"},{"date":"2026-12-30","resume":"OpenBMB a publié le 29 décembre les poids de MiniCPM-o 5.5, un modèle multimodal 35B (3B actifs) en formats BF16, GGUF, AWQ et GPTQ, sous licence Apache 2.0 donc utilisable commercialement. La version GGUF Q4_K_M pèse environ 21 Go : un assistant vocal et visuel local devient envisageable sur une machine musclée, sans dépendre d'une API payante, à condition de vérifier la mémoire réellement consommée selon le runtime.","source":"Idoras","tag":"Open source","titre":"MiniCPM-o 5.5 passe en open weights sous Apache 2.0","url":"https://idoras.com/news/minicpm-o-55-open-weights/"},{"date":"2026-12-29","resume":"Google a annoncé le 29 décembre qu'un attaquant a exploité une vulnérabilité liée aux identifiants d'un employé, entre le 24 et le 25 décembre, pour copier du code de Gemini 4 Carbon et Gemini 4 Hydrogen dans un environnement de test cloud isolé. Google dit n'avoir trouvé aucune trace de modification des modèles ni d'accès aux données d'entraînement, a déclaré l'incident à la SEC et le FBI enquête. Pas d'action immédiate pour un utilisateur, mais un rappel concret : les identifiants restent le maillon faible, même chez Google.","source":"Le Figaro","tag":"Sécurité","titre":"Code volé chez Google : Gemini 4 Carbon et Hydrogen visés à Noël","url":"https://www.lefigaro.fr/secteur/high-tech/deux-ia-de-google-se-font-pirater-des-copies-de-leur-code-dans-la-nature-20261229"},{"date":"2026-12-29","resume":"OpenAI a ajouté le 28 décembre des aperçus interactifs d'apps iPhone et iPad dans Codex Cloud : on décrit l'app dans ChatGPT, on la manipule en direct à côté du chat et on demande des modifications, sans installer Xcode. L'accès vise les abonnés Plus, Pro et Business ayant Codex Cloud ; l'aperçu tourne dans le navigateur sur une partie de SwiftUI, et un Mac avec Xcode reste nécessaire pour compiler, signer et installer l'app. Idéal pour prototyper vite une idée d'outil d'atelier.","source":"SiliconANGLE","tag":"Outils","titre":"Codex Cloud : tester une app iPhone depuis son iPhone, sans Mac","url":"https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/"},{"date":"2026-12-29","resume":"Un module chiffré découvert par des développeurs pouvait inspecter l'ordinateur ; Anthropic explique un test anti-fraude mené du 15 au 27 décembre sur moins de 10 % des comptes Free, Pro, Max et Ultra, sans lecture des conversations. Le test est éteint, les versions du 28 décembre retirent le module et Anthropic dit supprimer les données collectées. Action concrète : mettre Claude Desktop à jour.","source":"DEV Community","tag":"Sécurité","titre":"Anthropic retire un module caché de vérification d'appareil dans Claude Desktop","url":"https://dev.to/paullovelace/anthropic-removes-hidden-claude-desktop-device-check-data-being-deleted-but-trust-damage-stays-3069"},{"date":"2026-12-29","resume":"AWS a lancé le 28 décembre, en preview, Amazon Bedrock Managed Agents for OpenAI : la boucle d'agent Codex tourne sur Bedrock avec authentification IAM et sans frais de harness pendant la preview, tandis que les commandes s'exécutent sur une infrastructure contrôlée par le client. Limites : quatre régions seulement, aucune en Europe, pas d'isolation par utilisateur. Un signal fort — les agents deviennent une infrastructure cloud standard — mais pas encore adapté à un usage européen.","source":"AgentsCamp","tag":"Agents","titre":"AWS héberge la boucle d'agent Codex d'OpenAI sur Bedrock","url":"https://agentscamp.com/news/2026-12-29-aws-bedrock-managed-agents-openai-preview"},{"date":"2026-12-29","resume":"Le projet de loi chinois sur l'IA, en six chapitres et 81 articles, a été soumis en première lecture au Comité permanent de l'Assemblée populaire nationale, selon Xinhua le 29 décembre. Il couvre développement, gouvernance par niveaux et catégories, coopération internationale et responsabilités en cas de manquement à la sécurité — mais ce n'est qu'un début de processus, pas une loi adoptée. À suivre pour qui utilise des modèles ou outils chinois : les règles pourraient évoluer en 2027.","source":"Xinhua","tag":"Régulation","titre":"La Chine dépose son projet de loi IA : 81 articles en première lecture","url":"http://english.scio.gov.cn/chinavoices/2026-12/29/content_118832102.html"}],"reparation":[{"date":"2026-12-25","resume":"Publiée le 21 décembre 2026 pour iPhone 11 et modèles ultérieurs, iOS 27.3.1 corrige trois failles, dont une dans MobileBackup qu'Apple dit possiblement exploitée contre des personnes ciblées sur des versions antérieures à iOS 27.3. À l'atelier : mettre à jour les appareils en achat-revente avant livraison et ne jamais restaurer une sauvegarde d'origine inconnue sur un téléphone client ou de stock.","source":"HiMyTech","tag":"iOS","titre":"iOS 27.3.1 corrige une faille de sauvegarde exploitée","url":"https://himytech.com/ios-27-3-1-apple-faille-exploitee-mise-a-jour/"},{"date":"2026-12-28","resume":"La grille applicable depuis le 1er janvier 2026 donne 25 € pour un téléphone portable, casse d'écran comprise, déduits de la facture par un réparateur labellisé QualiRépar, pour un appareil hors garantie et une panne éligible. Un atelier non labellisé ne peut pas déduire ce bonus, même à prix égal. C'est un écart de prix client direct de 25 € à intégrer dans la décision de labellisation et les devis comparatifs.","source":"HiMyTech","tag":"Réglementation","titre":"Bonus réparation 2026 : 25 € pour un téléphone, QualiRépar uniquement","url":"https://himytech.com/bonus-reparation-2026-montants-par-appareil/"},{"date":"2026-12-23","resume":"Depuis le 17 décembre 2026, Apple et ses centres agréés ne réparent plus l'iPhone XS Max ni le 6s Plus et ne peuvent plus commander leurs pièces, alors que l'iPhone XS reste réparable sous réserve de stock. L'indépendant devient la seule voie matérielle : au 23 décembre, Piece2Tel listait des écrans XS Max de 19,38 € à 65,24 € et une batterie avec puce TI à 13,21 €, hors livraison. Prévenir le client que le message batterie non vérifiable peut rendre le pourcentage de santé inexact.","source":"Piece2Tel","tag":"Pièces","titre":"iPhone XS Max et 6s Plus classés obsolètes par Apple","url":"https://piece2tel.fr/blog/iphone-xs-max-obsolete-reparation"},{"date":"2026-12-21","resume":"Le règlement batteries s'appliquera le 18 février 2027, mais pour les smartphones, le règlement d'écoconception en vigueur depuis le 20 juin 2025 prime : un fabricant peut réserver le remplacement à un professionnel si l'appareil est étanche à l'immersion et garde au moins 83 % de capacité après 500 cycles et 80 % après 1 000 cycles. Les batteries de rechange doivent rester disponibles sept ans après la fin de commercialisation, et aucun logiciel ne doit empêcher l'usage d'une batterie compatible. Ne pas promettre des batteries « clipsables » en 2027, mais utiliser l'argument disponibilité des pièces.","source":"Atelier de Mobile","tag":"Réglementation","titre":"Batteries UE 2027 : pas de retour garanti du capot amovible","url":"https://atelierdemobile.com/batterie/batteries-remplacables-2027-regles-europeennes-smartphone/"},{"date":"2026-12-18","resume":"Selon l'Indice du Re! 2026 de Recommerce, l'iPhone 15 arrive premier des reconditionnés en France et en Europe, devant en France l'iPhone 13 puis l'iPhone 11, l'iPhone 12 et l'iPhone 14. Recommerce l'explique notamment par son port USB-C, premier sur iPhone, dans un contexte de hausse des prix du neuf. Pour l'achat-revente, le 15 devient la référence à sourcer en priorité, sans abandonner 13 et 11 qui restent dans le trio de tête français.","source":"MacPlus","tag":"Marché","titre":"L'iPhone 15, reconditionné le plus vendu en France en 2026","url":"https://www.macplus.net/depeche-269456-iphone-15-smartphone-reconditionne-plus-vendu-france-2026"},{"date":"2026-12-09","resume":"Selon les chiffres cités par Piece2Tel, les smartphones neufs ont pris jusqu'à 20 % depuis janvier 2026, la mémoire DRAM/NAND jusqu'à +300 % sur un an d'après IDC, sans accalmie attendue par les analystes avant 2028. Une batterie, un écran ou un connecteur coûtent une fraction du prix d'un neuf renchéri, ce qui renforce l'argument réparation et reconditionné au comptoir. En contrepartie, surveiller les prix d'achat des appareils et des cartes, car la mémoire pèse désormais lourd dans la valeur des modèles.","source":"Piece2Tel","tag":"Marché","titre":"Mémoire triplée : les smartphones neufs jusqu'à +20 % en 2026","url":"https://piece2tel.fr/blog/hausse-prix-smartphone-2027-reparer"},{"date":"2026-11-19","resume":"Après la plainte de HOP de décembre 2022, Apple sera jugé en France en juin 2027 pour entrave présumée à la réparation et au reconditionnement sur 24 modèles d'iPhone, sur des pratiques de novembre 2021 à juillet 2024 liées à la sérialisation des écrans, batteries et caméras. Apple conteste et met en avant le True Tone désormais possible avec des écrans tiers et le support élargi des pièces d'origine d'occasion. Aucune décision n'est rendue : ne pas promettre la disparition des messages de pièces, mais suivre le dossier, il vise exactement le quotidien de l'indépendant.","source":"MacRumors","tag":"Pièces","titre":"Apple jugé en France en juin 2027 sur l'appairage des pièces iPhone","url":"https://www.macrumors.com/2026/11/19/apple-faces-planned-obsolescence-trial/"}]},"updated":"2026-12-30"}
+{
+ "updated": "2026-12-31",
+ "sections": {
+  "ia": [
+   {
+    "titre": "Qwen-Image-3.5 : retoucher une photo produit 100 fois sans la déformer",
+    "resume": "Alibaba a lancé le 30 décembre Qwen-Image-3.5, modèle de génération et d'édition d'images qui préserve les zones non modifiées au pixel près sur plus de 100 retouches successives, accepte jusqu'à 10 images de référence et produit des PNG à fond transparent natif. Pour l'atelier, c'est l'outil idéal pour détourer un téléphone à vendre et décliner l'annonce en plusieurs formats sans refaire la photo. Accès par API, pas de poids ouverts annoncés.",
+    "source": "Qwen (blog officiel)",
+    "date": "2026-12-30",
+    "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+    "tag": "Image"
+   },
+   {
+    "titre": "TinyASR : la reconnaissance vocale de Telegram passe en Apache 2.0",
+    "resume": "Le 29 décembre, Telegram a relicencié TinyASR sous Apache 2.0 : un moteur de transcription hors ligne de 30 à 38 Mio par pack de langue, 75 langues, qui tourne sur téléphone, ordinateur et navigateur, utilisable même dans une app commerciale fermée. De quoi ajouter de la dictée locale et gratuite à un outil d'atelier, sans envoyer la voix dans le cloud. Les chiffres de précision restent ceux du projet, non vérifiés indépendamment.",
+    "source": "Hugging Face (TelegramMessenger)",
+    "date": "2026-12-29",
+    "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+    "tag": "Open source"
+   },
+   {
+    "titre": "Qwen-Audio-4 : Alibaba lance sa famille voix temps réel",
+    "resume": "Alibaba a publié le 30 décembre Qwen-Audio-4 : Live pour la conversation vocale temps réel en full-duplex (il écoute pendant qu'il parle), TTS pour la synthèse en 138 langues et ASR pour la reconnaissance en 153 langues, le tout par API. La voix conversationnelle devient une brique bon marché : à surveiller pour un assistant vocal d'atelier qui répond pendant qu'on a les mains dans un téléphone. Disponibilité internationale à vérifier avant de brancher quoi que ce soit.",
+    "source": "Lumo",
+    "date": "2026-12-30",
+    "url": "https://lumofyi.com/en/daily/2026-12-31/",
+    "tag": "Voix"
+   },
+   {
+    "titre": "SeedWorld 1.0 : ByteDance simule des mondes 4D programmables",
+    "resume": "ByteDance a lancé le 29 décembre au soir SeedWorld 1.0 Preview, un modèle de monde qui simule l'apparence mais aussi les règles : disposition spatiale, mouvements, caméras et logique d'événements contrôlables au clavier, à la souris ou en langage naturel, avec physique et audio natif. Accès réservé aux entreprises invitées pour l'instant. C'est le type de simulateur qui servira à entraîner des robots avant de les lâcher dans le réel.",
+    "source": "ByteDance Seed (blog officiel)",
+    "date": "2026-12-29",
+    "url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+    "tag": "Modèles de monde"
+   },
+   {
+    "titre": "Xiaomi-Robotics-2 : un robot généraliste prêt à l'emploi",
+    "resume": "Xiaomi a présenté le 30 décembre Xiaomi-Robotics-2, modèle robotique généraliste qui, sans réentraînement, a suivi des instructions en langage naturel sur plus de 200 tâches dans des environnements jamais vus, et plié des cartons 20 heures d'affilée en usine selon le constructeur. Poids ouverts et API annoncés, chiffres constructeur non vérifiés. La robotique de manipulation sort du laboratoire : à suivre pour l'automatisation des tâches répétitives.",
+    "source": "Xiaomi Robotics",
+    "date": "2026-12-30",
+    "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+    "tag": "Robotique"
+   },
+   {
+    "titre": "MAGI-2.5 : 70 références par vidéo générée, prix inchangé",
+    "resume": "Sand.ai a sorti le 30 décembre MAGI-2.5, modèle de génération vidéo qui accepte jusqu'à 70 éléments de référence par génération (50 images, 10 clips vidéo, 10 clips audio) au même prix qu'avant, en API. Plus de références, c'est un personnage ou un produit qui reste cohérent d'un plan à l'autre : utile pour des vidéos de présentation d'atelier ou d'annonces. Qualité revendiquée par l'éditeur, pas encore de score indépendant.",
+    "source": "Lumo",
+    "date": "2026-12-30",
+    "url": "https://lumofyi.com/en/daily/2026-12-31/",
+    "tag": "Vidéo"
+   },
+   {
+    "titre": "Corée du Sud : plus de 9 000 milliards de wons pour une IA de frontière",
+    "resume": "Séoul a dévoilé le 30 décembre son plan Frontier AI : plus de 9 000 milliards de wons publics et privés, une société mixte créée en juillet 2027 et des modèles visés de 2 à 4 000 milliards de paramètres, avec 10 000 GPU Nvidia à sécuriser par les candidats. Premiers résultats espérés fin 2027, priorité défense, science et industrie. Un nouvel acteur étatique dans la course aux très grands modèles.",
+    "source": "Lumo",
+    "date": "2026-12-30",
+    "url": "https://lumofyi.com/en/daily/2026-12-31/",
+    "tag": "Stratégie"
+   }
+  ],
+  "github": [
+   {
+    "titre": "fursonek/smooth — une barre et un lanceur façon macOS pour Windows 11",
+    "resume": "Écrit en Rust, smooth ajoute à Windows 11 une barre, un panneau d'accueil, un menu Démarrer et un sélecteur de fenêtres dans l'esprit de macOS. Créé le 24 décembre, il a déjà dépassé les 13 000 étoiles : la personnalisation de Windows reste un aimant à utilisateurs.",
+    "source": "GitHub",
+    "date": "2026-12-24",
+    "url": "https://github.com/fursonek/smooth",
+    "tag": "Rust · Windows",
+    "stars": 13464
+   },
+   {
+    "titre": "context-dot-dev/blood-browser — un navigateur headless écrit de zéro",
+    "resume": "Navigateur sans interface écrit entièrement dans le langage Blood : HTML, Markdown, captures d'écran, compatibilité Playwright, Puppeteer, Selenium et MCP, le tout en un seul fichier. Pour piloter des sites par agent IA sans embarquer tout Chromium, c'est une piste à suivre de près.",
+    "source": "GitHub",
+    "date": "2026-12-25",
+    "url": "https://github.com/context-dot-dev/blood-browser",
+    "tag": "JavaScript · navigateur",
+    "stars": 5617
+   },
+   {
+    "titre": "zhinea/tinydroid — tout Android 11 dans 50 Mo de RAM",
+    "resume": "Émulateur Android complet qui fait tourner des applications Android 11 dans un seul processus, sans machine virtuelle, sur Windows, Linux et dans le navigateur, avec ADB et ARM64. Tester une app ou un comportement Android sans téléphone dédié devient presque gratuit en ressources.",
+    "source": "GitHub",
+    "date": "2026-12-28",
+    "url": "https://github.com/zhinea/tinydroid",
+    "tag": "Rust · Android",
+    "stars": 3870
+   },
+   {
+    "titre": "everettjf/PocketNT — des programmes Windows sur Android, sans machine virtuelle",
+    "resume": "PocketNT exécute des programmes Windows sur Android via un noyau NT en mode utilisateur : ARM64 en natif, x64 et x86 32 bits via le traducteur de Windows lui-même. Les outils d'atelier Windows-only pourraient un jour tourner sur une tablette Android.",
+    "source": "GitHub",
+    "date": "2026-12-26",
+    "url": "https://github.com/everettjf/PocketNT",
+    "tag": "C++ · compatibilité",
+    "stars": 3550
+   },
+   {
+    "titre": "DeadInternetStudios/wet-pixels — du pixel art éclairé en 3D par un agent IA",
+    "resume": "Skill d'agent IA et boîte à outils Python pour créer du pixel art avec éclairage dynamique, météo et lumière 3D temps réel dans Godot et d'autres moteurs. Créé le 30 décembre, il a gagné des milliers d'étoiles en une journée.",
+    "source": "GitHub",
+    "date": "2026-12-30",
+    "url": "https://github.com/DeadInternetStudios/wet-pixels",
+    "tag": "Python · jeu vidéo",
+    "stars": 2576
+   },
+   {
+    "titre": "andrew-babo/gflow4ai — piloter Google Flow depuis ses agents IA",
+    "resume": "Studio Windows gratuit et open source qui laisse Claude, ChatGPT, Cursor ou tout agent MCP/REST créer images et vidéos avec ses propres comptes Google Flow. De quoi automatiser la production de visuels d'annonces ou de vidéos d'atelier depuis l'agent qu'on utilise déjà.",
+    "source": "GitHub",
+    "date": "2026-12-29",
+    "url": "https://github.com/andrew-babo/gflow4ai",
+    "tag": "TypeScript · vidéo IA",
+    "stars": 2134
+   },
+   {
+    "titre": "AgentlyLabs/OpenFactory — une usine d'agents de code qui se relisent entre eux",
+    "resume": "Standard ouvert pour faire travailler ensemble Claude Code, Codex, Grok et d'autres dans un même terminal, sur les abonnements déjà payés : une IA construit, une autre relit, l'humain décide. Exactement le schéma de relecture croisée qui évite les erreurs d'un agent seul.",
+    "source": "GitHub",
+    "date": "2026-12-24",
+    "url": "https://github.com/AgentlyLabs/OpenFactory",
+    "tag": "JavaScript · agents de code",
+    "stars": 1381
+   }
+  ],
+  "reparation": [
+   {
+    "titre": "Droit à la réparation : le projet de loi français est au Sénat, rien n'est encore applicable",
+    "resume": "Au 26 décembre 2026, un fabricant n'est toujours pas tenu par la loi française de réparer un appareil hors garantie : l'obligation de la directive européenne 2024/1799 attend sa transposition, le projet de loi n° 192 ayant été déposé au Sénat le 25 novembre. En attendant, pièces détachées 7 ans, bonus réparation et vices cachés restent les leviers concrets au comptoir. Ne pas promettre au client un droit qui n'existe pas encore en France.",
+    "source": "ActuPeople",
+    "date": "2026-12-26",
+    "url": "https://www.actupeople.fr/appareil-en-panne-hors-garantie-fabricant-oblige-de-reparer/",
+    "tag": "Réglementation"
+   },
+   {
+    "titre": "Directive réparation : garantie prolongée d'un an et prix de pièces publics en préparation",
+    "resume": "La directive 2024/1799, applicable dans l'Union depuis le 31 juillet 2026 mais en cours de transposition en France, prévoit une prolongation de garantie d'un an si le client choisit la réparation, l'interdiction des verrous logiciels injustifiés et la publication de prix indicatifs de réparations courantes. Quand les prix officiels des écrans et batteries seront publics, l'écart avec le tarif indépendant deviendra un argument chiffré, pièces à l'appui.",
+    "source": "HiMyTech",
+    "date": "2026-12-24",
+    "url": "https://himytech.com/droit-a-la-reparation-telephone/",
+    "tag": "Réglementation"
+   },
+   {
+    "titre": "Bonus réparation 2027 : toujours 25 € pour un smartphone",
+    "resume": "La grille 2027 confirme 25 € de bonus pour un smartphone réparé hors garantie chez un réparateur labellisé QualiRépar, casse d'écran éligible, déduits directement de la facture. Plus de 6 700 réparateurs labellisés sont répertoriés en France selon l'ADEME. Sans label, impossible d'appliquer la remise : c'est toujours le même écart de 25 € face au concurrent labellisé du coin.",
+    "source": "Aide-Sociale.fr",
+    "date": "2026-12-18",
+    "url": "https://www.aide-sociale.fr/bonus-reparation/",
+    "tag": "Réglementation"
+   },
+   {
+    "titre": "iOS 27.3 : compatible dès l'iPhone 11, mais Siri AI toujours absent en Europe",
+    "resume": "iOS 27.3, disponible depuis le 14 décembre et suivi d'iOS 27.3.1 le 21 décembre, s'installe sur tous les iPhone sous iOS 27 dès l'iPhone 11, mais Siri AI et la nouvelle app Santé exigent un iPhone 15 Pro ou plus récent, et Siri AI reste indisponible dans l'Union européenne. À l'atelier : ne pas vendre un iPhone 11 à 14 sur des fonctions IA qu'il n'aura pas, et vérifier la version installée avant livraison.",
+    "source": "NextMobiles",
+    "date": "2026-12-28",
+    "url": "https://www.nextmobiles.com/blog/ios-27-3-nouveautes-iphone-compatibles/",
+    "tag": "iOS"
+   },
+   {
+    "titre": "iPhone Duo : Apple vend les pièces de son pliable, écran interne à 579 €",
+    "resume": "Depuis le 17 novembre 2026, la boutique Self Service Repair française liste 21 pièces de l'iPhone Duo : écran interne pliable à 579 €, écran externe à 489 €, chaque batterie à 135 € (il y en a deux), connecteur USB-C à 119,08 €. Des prix de pièces seuls, sans main-d'œuvre, qui fixent le plafond de ce qu'un client acceptera de payer en indépendant. Sur un pliable cassé en achat-revente, le coût de l'écran décide de tout.",
+    "source": "Réparation 2 Téléphone",
+    "date": "2026-11-18",
+    "url": "https://reparation-2-telephone.fr/reparation-express-de-telephones/iphone-duo-apple-vend-les-pieces-de-son-pliable-en-reparation-libre-faut-il-sy-risquer/",
+    "tag": "Pièces"
+   },
+   {
+    "titre": "Prix de réparation 2026 : l'écart écran Apple contre pièce seule, chiffres relevés",
+    "resume": "Relevé de décembre 2026 aux États-Unis : Apple facture 279 à 379 dollars un écran iPhone 13 à 17 hors garantie, quand la pièce seule se vend 80 à 110 dollars chez un grand vendeur de pièces ; pour la batterie, 89 à 119 dollars chez Apple contre 46 à 65 dollars la pièce. Même en dollars, la structure est parlante : l'essentiel de la facture officielle n'est pas la pièce. C'est la marge de manœuvre de l'indépendant, à condition de sourcer la pièce au bon prix.",
+    "source": "CPU Academy",
+    "date": "2026-12-12",
+    "url": "https://cpu.academy/phone-repair-prices-2026/",
+    "tag": "Marché"
+   }
+  ]
+ },
+ "audios": {
+  "github": {
+   "duree": "4 min 36",
+   "titre": "Veille GitHub avec Jarvis — 30 décembre 2026",
+   "url": "https://open.spotify.com/episode/5lrWuK1L5foUtjIl6Am8Tt"
+  },
+  "ia": {
+   "duree": "5 min 20",
+   "titre": "Veille Tech / IA avec Jarvis — 30 décembre 2026",
+   "url": "https://open.spotify.com/episode/2LFctQJDgW9oIWznAshgWA"
+  }
+ }
+}
