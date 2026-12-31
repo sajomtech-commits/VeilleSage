@@ -126,6 +126,30 @@
   ],
   "reparation": [
    {
+    "titre": "Malware P7 : des milliers d'iPhone infectés, mettez les appareils clients à jour",
+    "resume": "iVerify a signalé le 29 décembre un voleur de données, baptisé P7, qui a infecté des milliers d'iPhone dans plus de 90 pays via de faux sites vidéo : mots de passe, portefeuilles crypto et messages sont visés. Les failles exploitées sont corrigées depuis iOS 26.3 et 18.7.7 : à l'atelier, vérifiez la version d'iOS de chaque appareil qui passe au comptoir et proposez la mise à jour avant restitution.",
+    "source": "Tech Between the Lines",
+    "date": "2026-12-30",
+    "url": "https://www.techbetweenthelines.com/iphone-stealer-malware-which-ios-update/",
+    "tag": "Sécurité iOS"
+   },
+   {
+    "titre": "Batteries remplaçables en 2027 : les smartphones pourront rester scellés",
+    "resume": "Au 29 décembre, rien n'est adopté pour reporter l'échéance du 18 février 2027, mais pour les téléphones c'est le règlement écoconception qui prime : un modèle étanche dont la batterie garde 80 % après 1 000 cycles pourra rester réservé à l'atelier. En revanche, batteries de rechange pendant sept ans et interdiction du blocage logiciel d'une batterie compatible : deux leviers concrets pour les indépendants.",
+    "source": "Dymastyle",
+    "date": "2026-12-29",
+    "url": "https://www.dymastyle.fr/batterie-de-telephone-remplacable-soi-meme-ce-qui-change-vraiment-le-18-fevrier-2027/",
+    "tag": "Batteries UE"
+   },
+   {
+    "titre": "iOS 27.3.1 : une faille de sauvegarde exploitée, deuxième alerte Apple en une semaine",
+    "resume": "Le CERT-In a émis le 28 décembre une alerte de gravité élevée : la faille CVE-2026-145459, dans le composant de sauvegarde d'iOS, serait exploitée activement. Le correctif est iOS 27.3.1 pour iPhone 11 et plus récents ; les XS/XR passent en 18.7.13. Argument simple au comptoir pour les clients qui repoussent les mises à jour.",
+    "source": "Ellixor Labs",
+    "date": "2026-12-28",
+    "url": "https://blog.ellixorlabs.com/cert-in-apple-warning-exploited-iphone-flaw-update-ios-27-3-1",
+    "tag": "Sécurité iOS"
+   },
+   {
     "titre": "Droit à la réparation : le projet de loi français est au Sénat, rien n'est encore applicable",
     "resume": "Au 26 décembre 2026, un fabricant n'est toujours pas tenu par la loi française de réparer un appareil hors garantie : l'obligation de la directive européenne 2024/1799 attend sa transposition, le projet de loi n° 192 ayant été déposé au Sénat le 25 novembre. En attendant, pièces détachées 7 ans, bonus réparation et vices cachés restent les leviers concrets au comptoir. Ne pas promettre au client un droit qui n'existe pas encore en France.",
     "source": "ActuPeople",
@@ -134,44 +158,20 @@
     "tag": "Réglementation"
    },
    {
+    "titre": "iPhone XS Max et 6s Plus obsolètes chez Apple : ces clients arrivent chez les indépendants",
+    "resume": "Depuis la mise à jour de sa liste le 17 décembre, Apple ne répare plus les XS Max et 6s Plus et ne fournit plus de pièces pour eux. Batteries et écrans seront les demandes principales, en pièces compatibles ou reconditionnées ; prévenez le client du message batterie non vérifiée sur XS Max et de la perte de True Tone si les données d'écran ne sont pas transférées.",
+    "source": "iParts4U",
+    "date": "2026-12-25",
+    "url": "https://www.iparts-4u.co.uk/blog/iphone-xs-max-6s-plus-obsolete-apple-repairs/",
+    "tag": "Pièces Apple"
+   },
+   {
     "titre": "Directive réparation : garantie prolongée d'un an et prix de pièces publics en préparation",
     "resume": "La directive 2024/1799, applicable dans l'Union depuis le 31 juillet 2026 mais en cours de transposition en France, prévoit une prolongation de garantie d'un an si le client choisit la réparation, l'interdiction des verrous logiciels injustifiés et la publication de prix indicatifs de réparations courantes. Quand les prix officiels des écrans et batteries seront publics, l'écart avec le tarif indépendant deviendra un argument chiffré, pièces à l'appui.",
     "source": "HiMyTech",
     "date": "2026-12-24",
     "url": "https://himytech.com/droit-a-la-reparation-telephone/",
     "tag": "Réglementation"
-   },
-   {
-    "titre": "Bonus réparation 2027 : toujours 25 € pour un smartphone",
-    "resume": "La grille 2027 confirme 25 € de bonus pour un smartphone réparé hors garantie chez un réparateur labellisé QualiRépar, casse d'écran éligible, déduits directement de la facture. Plus de 6 700 réparateurs labellisés sont répertoriés en France selon l'ADEME. Sans label, impossible d'appliquer la remise : c'est toujours le même écart de 25 € face au concurrent labellisé du coin.",
-    "source": "Aide-Sociale.fr",
-    "date": "2026-12-18",
-    "url": "https://www.aide-sociale.fr/bonus-reparation/",
-    "tag": "Réglementation"
-   },
-   {
-    "titre": "iOS 27.3 : compatible dès l'iPhone 11, mais Siri AI toujours absent en Europe",
-    "resume": "iOS 27.3, disponible depuis le 14 décembre et suivi d'iOS 27.3.1 le 21 décembre, s'installe sur tous les iPhone sous iOS 27 dès l'iPhone 11, mais Siri AI et la nouvelle app Santé exigent un iPhone 15 Pro ou plus récent, et Siri AI reste indisponible dans l'Union européenne. À l'atelier : ne pas vendre un iPhone 11 à 14 sur des fonctions IA qu'il n'aura pas, et vérifier la version installée avant livraison.",
-    "source": "NextMobiles",
-    "date": "2026-12-28",
-    "url": "https://www.nextmobiles.com/blog/ios-27-3-nouveautes-iphone-compatibles/",
-    "tag": "iOS"
-   },
-   {
-    "titre": "iPhone Duo : Apple vend les pièces de son pliable, écran interne à 579 €",
-    "resume": "Depuis le 17 novembre 2026, la boutique Self Service Repair française liste 21 pièces de l'iPhone Duo : écran interne pliable à 579 €, écran externe à 489 €, chaque batterie à 135 € (il y en a deux), connecteur USB-C à 119,08 €. Des prix de pièces seuls, sans main-d'œuvre, qui fixent le plafond de ce qu'un client acceptera de payer en indépendant. Sur un pliable cassé en achat-revente, le coût de l'écran décide de tout.",
-    "source": "Réparation 2 Téléphone",
-    "date": "2026-11-18",
-    "url": "https://reparation-2-telephone.fr/reparation-express-de-telephones/iphone-duo-apple-vend-les-pieces-de-son-pliable-en-reparation-libre-faut-il-sy-risquer/",
-    "tag": "Pièces"
-   },
-   {
-    "titre": "Prix de réparation 2026 : l'écart écran Apple contre pièce seule, chiffres relevés",
-    "resume": "Relevé de décembre 2026 aux États-Unis : Apple facture 279 à 379 dollars un écran iPhone 13 à 17 hors garantie, quand la pièce seule se vend 80 à 110 dollars chez un grand vendeur de pièces ; pour la batterie, 89 à 119 dollars chez Apple contre 46 à 65 dollars la pièce. Même en dollars, la structure est parlante : l'essentiel de la facture officielle n'est pas la pièce. C'est la marge de manœuvre de l'indépendant, à condition de sourcer la pièce au bon prix.",
-    "source": "CPU Academy",
-    "date": "2026-12-12",
-    "url": "https://cpu.academy/phone-repair-prices-2026/",
-    "tag": "Marché"
    }
   ]
  },
