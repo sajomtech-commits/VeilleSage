@@ -1,177 +1,177 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "sections": {
   "ia": [
    {
-    "titre": "Qwen-Image-3.5 : retoucher une photo produit 100 fois sans la déformer",
-    "resume": "Alibaba a lancé le 30 décembre Qwen-Image-3.5, modèle de génération et d'édition d'images qui préserve les zones non modifiées au pixel près sur plus de 100 retouches successives, accepte jusqu'à 10 images de référence et produit des PNG à fond transparent natif. Pour l'atelier, c'est l'outil idéal pour détourer un téléphone à vendre et décliner l'annonce en plusieurs formats sans refaire la photo. Accès par API, pas de poids ouverts annoncés.",
-    "source": "Qwen (blog officiel)",
-    "date": "2026-12-30",
-    "url": "https://qwen.ai/blog?id=qwen-image-3.5",
-    "tag": "Image"
+    "titre": "Grok 5 en bêta : SpaceXSI vise le code et l'ingénierie, accès très limité",
+    "resume": "SpaceXSI a ouvert le 31 décembre la bêta de Grok 5, modèle de 1,8 billion de paramètres entraîné selon l'entreprise en 11 jours sur 220 000 GPU, avec un score Artificial Analysis de 60 revendiqué. L'API bêta est réservée à des équipes sélectionnées, à 1 $ le million de tokens en entrée et 3 $ en sortie pendant la bêta. À surveiller comme moteur de code bon marché, mais aucun test indépendant ne confirme encore les chiffres.",
+    "source": "TestingCatalog",
+    "date": "2026-12-31",
+    "url": "https://www.testingcatalog.com/spacexsi-launches-grok-5-in-closed-beta-and-ultra-users/",
+    "tag": "Modèle"
    },
    {
-    "titre": "TinyASR : la reconnaissance vocale de Telegram passe en Apache 2.0",
-    "resume": "Le 29 décembre, Telegram a relicencié TinyASR sous Apache 2.0 : un moteur de transcription hors ligne de 30 à 38 Mio par pack de langue, 75 langues, qui tourne sur téléphone, ordinateur et navigateur, utilisable même dans une app commerciale fermée. De quoi ajouter de la dictée locale et gratuite à un outil d'atelier, sans envoyer la voix dans le cloud. Les chiffres de précision restent ceux du projet, non vérifiés indépendamment.",
-    "source": "Hugging Face (TelegramMessenger)",
-    "date": "2026-12-29",
-    "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+    "titre": "River-1-Base : 2,66 billions de paramètres en poids ouverts, par 4 personnes",
+    "resume": "River AI a publié le 31 décembre River-1-Base, modèle de base en poids ouverts de 2,66 billions de paramètres dont 52,8 milliards actifs par token, contexte natif d'un million de tokens, entraîné selon l'entreprise par quatre personnes en environ 60 jours. Ce n'est pas un assistant prêt à l'emploi et le checkpoint d'environ 5 To exige un centre de données. Le signal compte pour l'atelier : l'entraînement de frontière devient moins inaccessible, donc les modèles ouverts utiles arriveront plus vite.",
+    "source": "GPUJournal",
+    "date": "2026-12-31",
+    "url": "https://gpujournal.ai/story/river-1-base-open-weights-dec-31",
     "tag": "Open source"
    },
    {
-    "titre": "Qwen-Audio-4 : Alibaba lance sa famille voix temps réel",
-    "resume": "Alibaba a publié le 30 décembre Qwen-Audio-4 : Live pour la conversation vocale temps réel en full-duplex (il écoute pendant qu'il parle), TTS pour la synthèse en 138 langues et ASR pour la reconnaissance en 153 langues, le tout par API. La voix conversationnelle devient une brique bon marché : à surveiller pour un assistant vocal d'atelier qui répond pendant qu'on a les mains dans un téléphone. Disponibilité internationale à vérifier avant de brancher quoi que ce soit.",
-    "source": "Lumo",
-    "date": "2026-12-30",
-    "url": "https://lumofyi.com/en/daily/2026-12-31/",
-    "tag": "Voix"
+    "titre": "Gemini Flash : les prix API doublent au 1er janvier",
+    "resume": "Au 1er janvier 2027, les tarifs payants Gemini 3.8 Flash et 3.6 Flash passent de 0,75 $ à 1,50 $ le million de tokens en entrée et de 3,75 $ à 7,50 $ en sortie, selon la grille Google reprise par LLMtrack. Si un outil d'atelier ou une veille tourne sur Flash, sa facture double sans aucun changement de trafic. Recalculez les gros usages et comparez avec les modèles Lite, inchangés dans cette grille.",
+    "source": "LLMtrack",
+    "date": "2027-01-01",
+    "url": "https://llm-track.com/blog/gemini-flash-price-increase-january-2027",
+    "tag": "Prix API"
    },
    {
-    "titre": "SeedWorld 1.0 : ByteDance simule des mondes 4D programmables",
-    "resume": "ByteDance a lancé le 29 décembre au soir SeedWorld 1.0 Preview, un modèle de monde qui simule l'apparence mais aussi les règles : disposition spatiale, mouvements, caméras et logique d'événements contrôlables au clavier, à la souris ou en langage naturel, avec physique et audio natif. Accès réservé aux entreprises invitées pour l'instant. C'est le type de simulateur qui servira à entraîner des robots avant de les lâcher dans le réel.",
-    "source": "ByteDance Seed (blog officiel)",
-    "date": "2026-12-29",
-    "url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
-    "tag": "Modèles de monde"
+    "titre": "MAI Cyber 2 Flash : Microsoft déploie son chasseur de failles en France centrale",
+    "resume": "Microsoft a annoncé le 31 décembre l'arrivée de MAI Cyber 2 Flash dans MDASH, son système agentique de découverte de vulnérabilités, notamment en région France centrale, avec 85,14 % de rappel dans ses tests internes contre 90,70 % pour GPT-6 Cyber, à environ 11 % du coût d'inférence. Chiffres Microsoft, non reproduits indépendamment. Pour vos projets hébergés, c'est le signe que l'audit de code par agent devient une brique standard et peu chère.",
+    "source": "AI Seeker",
+    "date": "2027-01-01",
+    "url": "https://aiseeker.dev/en/models/mai-cyber-2-flash-mdash-baseten-trusted-access/",
+    "tag": "Sécurité"
    },
    {
-    "titre": "Xiaomi-Robotics-2 : un robot généraliste prêt à l'emploi",
-    "resume": "Xiaomi a présenté le 30 décembre Xiaomi-Robotics-2, modèle robotique généraliste qui, sans réentraînement, a suivi des instructions en langage naturel sur plus de 200 tâches dans des environnements jamais vus, et plié des cartons 20 heures d'affilée en usine selon le constructeur. Poids ouverts et API annoncés, chiffres constructeur non vérifiés. La robotique de manipulation sort du laboratoire : à suivre pour l'automatisation des tâches répétitives.",
-    "source": "Xiaomi Robotics",
+    "titre": "Hugging Face ARD 1.0 et Banyan : les agents trouvent les données ouvertes tout seuls",
+    "resume": "Hugging Face a publié le 30 décembre Agentic Resource Discovery 1.0 et Banyan, un service qui décrit plus de 125 000 variables publiques (SEC, Banque mondiale, Eurostat, recensement américain) pour que l'agent aille chercher le chiffre chez l'éditeur, sans connecteur codé en dur. Le point d'accès MCP est public et sans clé. C'est exactement le schéma à copier pour brancher un agent d'atelier sur des catalogues et prix qui bougent.",
+    "source": "FossWire",
     "date": "2026-12-30",
-    "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
-    "tag": "Robotique"
+    "url": "https://fosswire.org/news/agentic-resource-discovery-10-and-banyan-give-ai-agents-a-st",
+    "tag": "Agents"
    },
    {
-    "titre": "MAGI-2.5 : 70 références par vidéo générée, prix inchangé",
-    "resume": "Sand.ai a sorti le 30 décembre MAGI-2.5, modèle de génération vidéo qui accepte jusqu'à 70 éléments de référence par génération (50 images, 10 clips vidéo, 10 clips audio) au même prix qu'avant, en API. Plus de références, c'est un personnage ou un produit qui reste cohérent d'un plan à l'autre : utile pour des vidéos de présentation d'atelier ou d'annonces. Qualité revendiquée par l'éditeur, pas encore de score indépendant.",
-    "source": "Lumo",
-    "date": "2026-12-30",
-    "url": "https://lumofyi.com/en/daily/2026-12-31/",
-    "tag": "Vidéo"
+    "titre": "LG Onspire : un agent maître coordonne toute la voiture",
+    "resume": "LG a annoncé le 31 décembre Onspire, présenté au CES 2027 : cinq briques (capteurs, calcul, connectivité, écrans, IA) coordonnées par un agent maître qui comprend le contexte du conducteur, avec des collaborations NVIDIA, Qualcomm et Google Gemini. Présentation réservée aux clients automobiles invités, aucun véhicule ni prix annoncés. Le schéma agent maître + agents spécialisés est celui qui s'impose partout, atelier compris.",
+    "source": "LG Global Newsroom",
+    "date": "2026-12-31",
+    "url": "https://www.lg.com/global/newsroom/news/vehicle-solutions/lg-electronics-to-unveil-lg-onspire-at-ces-2027-putting-ai-at-the-heart-of-the-vehicle/",
+    "tag": "Agents"
    },
    {
-    "titre": "Corée du Sud : plus de 9 000 milliards de wons pour une IA de frontière",
-    "resume": "Séoul a dévoilé le 30 décembre son plan Frontier AI : plus de 9 000 milliards de wons publics et privés, une société mixte créée en juillet 2027 et des modèles visés de 2 à 4 000 milliards de paramètres, avec 10 000 GPU Nvidia à sécuriser par les candidats. Premiers résultats espérés fin 2027, priorité défense, science et industrie. Un nouvel acteur étatique dans la course aux très grands modèles.",
-    "source": "Lumo",
-    "date": "2026-12-30",
-    "url": "https://lumofyi.com/en/daily/2026-12-31/",
-    "tag": "Stratégie"
+    "titre": "Codex Cloud prévisualise les apps iPhone sans Xcode",
+    "resume": "OpenAI a ajouté le 28 décembre les aperçus en direct d'apps iPhone et iPad dans Codex Cloud pour les abonnés Plus, Pro et Business : on décrit l'app, on la teste à côté du chat, sans installer Xcode. Compiler, signer et installer l'app native exige toujours un Mac avec Xcode, et Android n'est pas couvert. Utile pour prototyper un outil d'atelier sur iPhone avant d'investir dans la chaîne Apple complète.",
+    "source": "AgentRank",
+    "date": "2026-12-28",
+    "url": "https://agentrank.tools/new/",
+    "tag": "Outils dev"
    }
   ],
   "github": [
    {
-    "titre": "fursonek/smooth — une barre et un lanceur façon macOS pour Windows 11",
-    "resume": "Écrit en Rust, smooth ajoute à Windows 11 une barre, un panneau d'accueil, un menu Démarrer et un sélecteur de fenêtres dans l'esprit de macOS. Créé le 24 décembre, il a déjà dépassé les 13 000 étoiles : la personnalisation de Windows reste un aimant à utilisateurs.",
-    "source": "GitHub",
-    "date": "2026-12-24",
-    "url": "https://github.com/fursonek/smooth",
-    "tag": "Rust · Windows",
-    "stars": 13464
-   },
-   {
-    "titre": "context-dot-dev/blood-browser — un navigateur headless écrit de zéro",
-    "resume": "Navigateur sans interface écrit entièrement dans le langage Blood : HTML, Markdown, captures d'écran, compatibilité Playwright, Puppeteer, Selenium et MCP, le tout en un seul fichier. Pour piloter des sites par agent IA sans embarquer tout Chromium, c'est une piste à suivre de près.",
-    "source": "GitHub",
-    "date": "2026-12-25",
-    "url": "https://github.com/context-dot-dev/blood-browser",
-    "tag": "JavaScript · navigateur",
-    "stars": 5617
-   },
-   {
-    "titre": "zhinea/tinydroid — tout Android 11 dans 50 Mo de RAM",
-    "resume": "Émulateur Android complet qui fait tourner des applications Android 11 dans un seul processus, sans machine virtuelle, sur Windows, Linux et dans le navigateur, avec ADB et ARM64. Tester une app ou un comportement Android sans téléphone dédié devient presque gratuit en ressources.",
+    "titre": "NarYuki/Droidmony — HarmonyOS comme simple app sur Android ARM64",
+    "resume": "Droidmony fait tourner HarmonyOS comme une application ordinaire sur un téléphone Android ARM64, sans machine virtuelle ni root. Créé le 28 décembre, il dépasse déjà les 3 300 étoiles : tester un environnement Huawei sans appareil dédié devient envisageable à l'atelier.",
     "source": "GitHub",
     "date": "2026-12-28",
-    "url": "https://github.com/zhinea/tinydroid",
-    "tag": "Rust · Android",
-    "stars": 3870
+    "url": "https://github.com/NarYuki/Droidmony",
+    "tag": "Kotlin · Android",
+    "stars": 3380
    },
    {
-    "titre": "everettjf/PocketNT — des programmes Windows sur Android, sans machine virtuelle",
-    "resume": "PocketNT exécute des programmes Windows sur Android via un noyau NT en mode utilisateur : ARM64 en natif, x64 et x86 32 bits via le traducteur de Windows lui-même. Les outils d'atelier Windows-only pourraient un jour tourner sur une tablette Android.",
+    "titre": "colombo-77/Trapman — un labyrinthe-piège sans fin pour agents attaquants",
+    "resume": "Trapman est un pot de miel qui enferme les agents IA d'attaque dans un labyrinthe sans fin, pour les observer et les épuiser. Créé le 28 décembre, il a passé les 1 400 étoiles : la défense contre les agents automatisés devient un sujet d'outil à part entière.",
     "source": "GitHub",
-    "date": "2026-12-26",
-    "url": "https://github.com/everettjf/PocketNT",
+    "date": "2026-12-28",
+    "url": "https://github.com/colombo-77/Trapman",
+    "tag": "JavaScript · sécurité",
+    "stars": 1488
+   },
+   {
+    "titre": "WindySha/WinDroid — Windows 10 Mobile ARM64 natif dans une app Android",
+    "resume": "WinDroid exécute Windows 10 Mobile ARM64 non modifié nativement sur Android, dans une application ordinaire, sans root ni machine virtuelle. Créé le 28 décembre, plus de 1 300 étoiles : la compatibilité croisée entre systèmes mobiles reste un terrain très actif.",
+    "source": "GitHub",
+    "date": "2026-12-28",
+    "url": "https://github.com/WindySha/WinDroid",
     "tag": "C++ · compatibilité",
-    "stars": 3550
+    "stars": 1341
    },
    {
-    "titre": "DeadInternetStudios/wet-pixels — du pixel art éclairé en 3D par un agent IA",
-    "resume": "Skill d'agent IA et boîte à outils Python pour créer du pixel art avec éclairage dynamique, météo et lumière 3D temps réel dans Godot et d'autres moteurs. Créé le 30 décembre, il a gagné des milliers d'étoiles en une journée.",
-    "source": "GitHub",
-    "date": "2026-12-30",
-    "url": "https://github.com/DeadInternetStudios/wet-pixels",
-    "tag": "Python · jeu vidéo",
-    "stars": 2576
-   },
-   {
-    "titre": "andrew-babo/gflow4ai — piloter Google Flow depuis ses agents IA",
-    "resume": "Studio Windows gratuit et open source qui laisse Claude, ChatGPT, Cursor ou tout agent MCP/REST créer images et vidéos avec ses propres comptes Google Flow. De quoi automatiser la production de visuels d'annonces ou de vidéos d'atelier depuis l'agent qu'on utilise déjà.",
+    "titre": "anomalyco/bleed — design, retouche photo et code sur un même canevas navigateur",
+    "resume": "Bleed est un outil de design dans le navigateur : mise en page, retouche photo, shaders en direct et code sur un seul canevas, pensé pour les humains et les agents, gratuit et sans compte. Créé le 29 décembre, près de 1 200 étoiles : de quoi préparer des visuels d'annonces sans suite lourde.",
     "source": "GitHub",
     "date": "2026-12-29",
-    "url": "https://github.com/andrew-babo/gflow4ai",
-    "tag": "TypeScript · vidéo IA",
-    "stars": 2134
+    "url": "https://github.com/anomalyco/bleed",
+    "tag": "Design · navigateur",
+    "stars": 1198
    },
    {
-    "titre": "AgentlyLabs/OpenFactory — une usine d'agents de code qui se relisent entre eux",
-    "resume": "Standard ouvert pour faire travailler ensemble Claude Code, Codex, Grok et d'autres dans un même terminal, sur les abonnements déjà payés : une IA construit, une autre relit, l'humain décide. Exactement le schéma de relecture croisée qui évite les erreurs d'un agent seul.",
+    "titre": "farrashaykar/not-just-x — une skill anti-slop qui garde les faits et la voix",
+    "resume": "Cette skill d'agent détecte les tics d'écriture machine et humanise les textes en anglais et indonésien, avec un français en bêta, sans exiger de modèle de frontière. Créée le 28 décembre, près de 1 200 étoiles : utile pour des annonces et réponses clients qui ne sonnent pas robot.",
     "source": "GitHub",
-    "date": "2026-12-24",
-    "url": "https://github.com/AgentlyLabs/OpenFactory",
-    "tag": "JavaScript · agents de code",
-    "stars": 1381
+    "date": "2026-12-28",
+    "url": "https://github.com/farrashaykar/not-just-x",
+    "tag": "JavaScript · skill agent",
+    "stars": 1180
+   },
+   {
+    "titre": "anomalyco/switchblade — un lanceur clavier natif pour macOS, Windows et Linux",
+    "resume": "Switchblade est un lanceur au clavier natif, écrit en Blood, pour macOS, Windows et Linux, avec presse-papiers et recherche sur le poste. Créé le 28 décembre, plus de 1 100 étoiles : les petits outils système rapides gardent leur public.",
+    "source": "GitHub",
+    "date": "2026-12-28",
+    "url": "https://github.com/anomalyco/switchblade",
+    "tag": "C · lanceur",
+    "stars": 1143
+   },
+   {
+    "titre": "AffPapa/Kaban — un navigateur Mac où chaque fenêtre est un profil isolé",
+    "resume": "Kaban est un navigateur Mac sur WebKit où chaque fenêtre est un profil séparé avec ses cookies, son proxy et ses mots de passe, documents, tableurs, notes et mail intégrés. Créé le 30 décembre, plus de 1 100 étoiles : séparer comptes fournisseurs et comptes perso dans des profils étanches, c'est exactement un besoin d'atelier.",
+    "source": "GitHub",
+    "date": "2026-12-30",
+    "url": "https://github.com/AffPapa/Kaban",
+    "tag": "Swift · navigateur",
+    "stars": 1121
    }
   ],
   "reparation": [
    {
-    "titre": "Malware P7 : des milliers d'iPhone infectés, mettez les appareils clients à jour",
-    "resume": "iVerify a signalé le 29 décembre un voleur de données, baptisé P7, qui a infecté des milliers d'iPhone dans plus de 90 pays via de faux sites vidéo : mots de passe, portefeuilles crypto et messages sont visés. Les failles exploitées sont corrigées depuis iOS 26.3 et 18.7.7 : à l'atelier, vérifiez la version d'iOS de chaque appareil qui passe au comptoir et proposez la mise à jour avant restitution.",
+    "titre": "Exploit d0wnp0ur : iOS 27.0 à 27.2.1 attaqués depuis des sites web, passez en 27.3.1",
+    "resume": "iVerify et Report URI ont signalé le 31 décembre d0wnp0ur, un kit qui exploite des failles Safari déjà corrigées pour attaquer les iPhone sous iOS 27.0 à 27.2.1 dès la visite d'une page piégée, sans rien à télécharger. Aucune victime confirmée à ce stade, mais le kit évolue vite. Au comptoir : vérifiez la version de chaque appareil et installez iOS 27.3.1 avant restitution.",
     "source": "Tech Between the Lines",
-    "date": "2026-12-30",
-    "url": "https://www.techbetweenthelines.com/iphone-stealer-malware-which-ios-update/",
+    "date": "2026-12-31",
+    "url": "https://www.techbetweenthelines.com/d0wnp0ur-iphone-attack-ios-27/",
     "tag": "Sécurité iOS"
    },
    {
-    "titre": "Batteries remplaçables en 2027 : les smartphones pourront rester scellés",
-    "resume": "Au 29 décembre, rien n'est adopté pour reporter l'échéance du 18 février 2027, mais pour les téléphones c'est le règlement écoconception qui prime : un modèle étanche dont la batterie garde 80 % après 1 000 cycles pourra rester réservé à l'atelier. En revanche, batteries de rechange pendant sept ans et interdiction du blocage logiciel d'une batterie compatible : deux leviers concrets pour les indépendants.",
-    "source": "Dymastyle",
+    "titre": "Lignes vertes après iOS 18 : Apple s'engagerait à réparer sous garantie en Inde",
+    "resume": "Selon Storyboard18 le 31 décembre, Apple a assuré au ministère indien de la Consommation que les écrans touchés par des lignes vertes, roses ou blanches après la mise à jour iOS 18 seraient réparés sous garantie, pendant l'enquête du régulateur CCPA, dont le rapport est attendu en janvier 2027. Apple conteste un problème systémique et parle surtout de l'iPhone 13. En France, rien de tel n'est annoncé : documentez le symptôme et la version d'iOS avant de vendre un écran.",
+    "source": "Storyboard18",
+    "date": "2026-12-31",
+    "url": "https://www.storyboard18.com/brand-marketing/apple-may-cover-iphone-screen-repairs-linked-to-ios-18-glitches-under-warranty-amid-ccpa-probe-ws-l-117866.htm",
+    "tag": "Écrans iPhone"
+   },
+   {
+    "titre": "Tarifs Samsung US relevés le 29 décembre : écran S26 à 209 $, batterie à 99 $",
+    "resume": "Les prix conseillés Samsung aux États-Unis, relevés le 29 décembre, donnent un écran Galaxy S26 à 209 $, S26 Ultra à 289 $ et une batterie à 99 $ sur la plupart des S24 à S26, pièces et main-d'œuvre comprises. Ce sont des tarifs américains, pas français, mais ils fixent le plafond officiel auquel le client compare votre devis. L'écran reste la réparation qui fait hésiter, la batterie celle qui se vend.",
+    "source": "OrbitVerdict",
     "date": "2026-12-29",
-    "url": "https://www.dymastyle.fr/batterie-de-telephone-remplacable-soi-meme-ce-qui-change-vraiment-le-18-fevrier-2027/",
-    "tag": "Batteries UE"
+    "url": "https://orbitverdict.com/samsung-repair-costs-us/",
+    "tag": "Prix Samsung"
    },
    {
-    "titre": "iOS 27.3.1 : une faille de sauvegarde exploitée, deuxième alerte Apple en une semaine",
-    "resume": "Le CERT-In a émis le 28 décembre une alerte de gravité élevée : la faille CVE-2026-145459, dans le composant de sauvegarde d'iOS, serait exploitée activement. Le correctif est iOS 27.3.1 pour iPhone 11 et plus récents ; les XS/XR passent en 18.7.13. Argument simple au comptoir pour les clients qui repoussent les mises à jour.",
-    "source": "Ellixor Labs",
+    "titre": "iOS Recovery : l'écran de réparation intégré d'iOS 27 à connaître avant de restaurer",
+    "resume": "Un guide vérifié le 28 décembre contre les pages Apple détaille iOS Recovery, l'écran de réparation intégré d'iOS 27 pour iPhone 11 et plus récents, accessible en maintenant le bouton latéral après extinction. Avant une restauration qui efface tout, c'est l'étape à tenter sur un appareil qui ne démarre plus. À intégrer au diagnostic logiciel avant de conclure à la carte mère.",
+    "source": "MobilesTechLand",
     "date": "2026-12-28",
-    "url": "https://blog.ellixorlabs.com/cert-in-apple-warning-exploited-iphone-flaw-update-ios-27-3-1",
-    "tag": "Sécurité iOS"
+    "url": "https://www.mobilestechland.com/iphone-wont-turn-on/",
+    "tag": "Diagnostic iOS"
    },
    {
-    "titre": "Droit à la réparation : le projet de loi français est au Sénat, rien n'est encore applicable",
-    "resume": "Au 26 décembre 2026, un fabricant n'est toujours pas tenu par la loi française de réparer un appareil hors garantie : l'obligation de la directive européenne 2024/1799 attend sa transposition, le projet de loi n° 192 ayant été déposé au Sénat le 25 novembre. En attendant, pièces détachées 7 ans, bonus réparation et vices cachés restent les leviers concrets au comptoir. Ne pas promettre au client un droit qui n'existe pas encore en France.",
-    "source": "ActuPeople",
-    "date": "2026-12-26",
-    "url": "https://www.actupeople.fr/appareil-en-panne-hors-garantie-fabricant-oblige-de-reparer/",
-    "tag": "Réglementation"
+    "titre": "Prix de réparation 2027 en France : batterie 39 à 110 €, écran 69 à plus de 400 €",
+    "resume": "Une grille française consultée le 27 décembre situe la batterie entre 39 et 110 € et l'écran entre 69 et plus de 400 € avant bonus, avec un écran iPhone 13/14 médian à 215 € contre une valeur d'occasion d'environ 200 € pour un iPhone 13. Le calcul réparer ou remplacer se joue donc au modèle près. Ces médianes servent d'argument chiffré quand un client hésite entre écran neuf et téléphone reconditionné.",
+    "source": "btobjob",
+    "date": "2026-12-27",
+    "url": "https://btobjob.com/professions/depannage-telephonie",
+    "tag": "Prix France"
    },
    {
-    "titre": "iPhone XS Max et 6s Plus obsolètes chez Apple : ces clients arrivent chez les indépendants",
-    "resume": "Depuis la mise à jour de sa liste le 17 décembre, Apple ne répare plus les XS Max et 6s Plus et ne fournit plus de pièces pour eux. Batteries et écrans seront les demandes principales, en pièces compatibles ou reconditionnées ; prévenez le client du message batterie non vérifiée sur XS Max et de la perte de True Tone si les données d'écran ne sont pas transférées.",
-    "source": "iParts4U",
-    "date": "2026-12-25",
-    "url": "https://www.iparts-4u.co.uk/blog/iphone-xs-max-6s-plus-obsolete-apple-repairs/",
-    "tag": "Pièces Apple"
-   },
-   {
-    "titre": "Directive réparation : garantie prolongée d'un an et prix de pièces publics en préparation",
-    "resume": "La directive 2024/1799, applicable dans l'Union depuis le 31 juillet 2026 mais en cours de transposition en France, prévoit une prolongation de garantie d'un an si le client choisit la réparation, l'interdiction des verrous logiciels injustifiés et la publication de prix indicatifs de réparations courantes. Quand les prix officiels des écrans et batteries seront publics, l'écart avec le tarif indépendant deviendra un argument chiffré, pièces à l'appui.",
-    "source": "HiMyTech",
-    "date": "2026-12-24",
-    "url": "https://himytech.com/droit-a-la-reparation-telephone/",
-    "tag": "Réglementation"
+    "titre": "Bonus réparation : 25 € sur un téléphone, 30 € avec une pièce d'économie circulaire",
+    "resume": "Le bonus réparation reste de 25 € pour un smartphone hors garantie chez un réparateur labellisé QualiRépar, casse d'écran comprise, et passe à 30 € si la pièce vient de l'économie circulaire, selon la page mise à jour le 18 décembre. Sans label, impossible de l'appliquer à la facture du client. Si l'atelier vise le label en 2027, c'est 25 à 30 € d'écart sur chaque devis éligible.",
+    "source": "Aide-Sociale.fr",
+    "date": "2026-12-18",
+    "url": "https://www.aide-sociale.fr/bonus-reparation/",
+    "tag": "Bonus QualiRépar"
    }
   ]
  },
